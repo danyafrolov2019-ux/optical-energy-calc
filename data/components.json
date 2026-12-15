@@ -1,0 +1,53 @@
+{
+  "wavelength_nm": 635,
+  "system": "laser → polarizer → sample → analyzer → photodetector",
+  "source": {
+    "model": "Thorlabs CPS635R",
+    "type": "Collimated laser diode module",
+    "wavelength_nm": 635,
+    "power_mW": 1.2,
+    "beam": "round, collimated",
+    "polarization_extinction_dB": 20,
+    "laser_class": "3R",
+    "docs": "https://www.thorlabs.com/item/CPS635R",
+    "notes": "Постоянная мощность (constant power), типичная длина волны 635 нм."
+  },
+  "polarizer": {
+    "model": "Thorlabs LPVISE100-A",
+    "type": "Polymer linear polarizer (Ø1\")",
+    "wavelength_range_nm": [400, 700],
+    "extinction_ratio": "100:1",
+    "transmission_aligned": 0.80,
+    "docs": "https://www.thorlabs.com/item/LPVISE100-A",
+    "notes": "Плёночный линейный поляризатор для видимого диапазона; согласован с λ=635 нм."
+  },
+  "analyzer": {
+    "model": "Thorlabs LPVISE100-A",
+    "type": "Polymer linear polarizer (Ø1\") — тот же тип, что поляризатор",
+    "wavelength_range_nm": [400, 700],
+    "extinction_ratio": "100:1",
+    "transmission_aligned": 0.80,
+    "docs": "https://www.thorlabs.com/item/LPVISE100-A",
+    "notes": "Анализator: закон Малюса cos²φ относительно оси поляризатора."
+  },
+  "sample": {
+    "name": "Прозрачный объект исследования",
+    "typical_transmission": 0.85,
+    "notes": "Задаётся пользователем (τ_obj). Пример: прозрачная пластина / кювета."
+  },
+  "detector": {
+    "model": "Thorlabs DET36A2",
+    "type": "Si biased photodetector",
+    "wavelength_range_nm": [350, 1100],
+    "active_area_mm2": 13.0,
+    "peak_responsivity_A_per_W": 0.65,
+    "peak_wavelength_nm": 970,
+    "responsivity_at_635_nm_A_per_W": 0.45,
+    "dark_current_nA": 0.35,
+    "rise_time_ns_at_632nm": 14,
+    "nep_W_per_sqrtHz": 1.6e-14,
+    "load_resistance_ohm_default": 50,
+    "docs": "https://www.thorlabs.com/item/DET36A2",
+    "notes": "Спектральная чувствительность ~0.45 A/W на 635 нм (по кривой responsivity)."
+  }
+}

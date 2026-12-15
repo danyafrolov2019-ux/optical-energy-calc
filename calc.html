@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Энергетический расчёт ОС</title>
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --ink: #1c1a17;
+      --accent: #b73a22;
+      --panel: #fffdf8;
+      --line: #d9d0c3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background:
+        radial-gradient(circle at 10% 0%, #ffe7d4 0%, transparent 40%),
+        radial-gradient(circle at 90% 10%, #d9e8ff 0%, transparent 35%),
+        var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+    }
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 18px 48px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 600;
+      font-size: 1.7rem;
+      margin: 0 0 6px;
+    }
+    .sub { color: #5b554c; margin-bottom: 22px; }
+    .scheme {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 18px;
+      overflow-x: auto;
+    }
+    .flow {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: 0.92rem;
+    }
+    .chip {
+      background: #1f1b17;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+    .chip.red { background: var(--accent); }
+    .chip.blue { background: #1d4e89; }
+    .chip.teal { background: #1f6b4a; }
+    .arrow { color: #8a8174; font-weight: 700; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    label {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      align-items: center;
+      margin: 8px 0;
+      font-size: 0.92rem;
+    }
+    input[type="number"] {
+      width: 110px;
+      padding: 6px 8px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      font: inherit;
+    }
+    button {
+      margin-top: 12px;
+      background: var(--accent);
+      color: #fff;
+      border: 0;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font: inherit;
+      cursor: pointer;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      padding: 8px 6px;
+      text-align: left;
+    }
+    th { color: #5b554c; font-weight: 600; }
+    .kpi {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .kpi div {
+      background: #f7f1e8;
+      border-radius: 8px;
+      padding: 10px;
+    }
+    .kpi strong { display: block; font-size: 1.05rem; }
+    canvas {
+      width: 100%;
+      height: 220px;
+      margin-top: 12px;
+      background: #fff;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+    }
+    .models {
+      margin-top: 18px;
+      font-size: 0.9rem;
+      color: #4d463c;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Энергетический расчёт оптической системы</h1>
+    <p class="sub">Лазер → поляризатор → объект → анализатор → фотоприёмник · λ = 635 нм</p>
+
+    <div class="scheme">
+      <div class="flow">
+        <span class="chip red">Лазер CPS635R</span><span class="arrow">→</span>
+        <span class="chip blue">Поляризатор LPVISE100-A</span><span class="arrow">→</span>
+        <span class="chip">Объект τ_obj</span><span class="arrow">→</span>
+        <span class="chip blue">Анализатор LPVISE100-A</span><span class="arrow">→</span>
+        <span class="chip teal">ФП DET36A2</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Параметры</h2>
+        <label>P0, мВт <input id="P0" type="number" step="0.01" value="1.2" /></label>
+        <label>θ (лазер–пол.), ° <input id="theta" type="number" step="1" value="0" /></label>
+        <label>τ_p <input id="tau_p" type="number" step="0.01" min="0" max="1" value="0.8" /></label>
+        <label>τ_obj <input id="tau_obj" type="number" step="0.01" min="0" max="1" value="0.85" /></label>
+        <label>φ (пол.–ан.), ° <input id="phi" type="number" step="1" value="0" /></label>
+        <label>τ_a <input id="tau_a" type="number" step="0.01" min="0" max="1" value="0.8" /></label>
+        <label>η_g <input id="eta_g" type="number" step="0.01" min="0" max="1" value="1" /></label>
+        <label>S(λ), А/Вт <input id="S" type="number" step="0.01" value="0.45" /></label>
+        <label>R_L, Ом <input id="RL" type="number" step="1" value="50" /></label>
+        <button id="calc">Рассчитать</button>
+        <p class="models">
+          Значения по умолчанию — из документации на элементы (см. docs/REPORT.md).
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Результаты</h2>
+        <table>
+          <thead>
+            <tr><th>Каскад</th><th>P, мВт</th><th>τ этапа</th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div class="kpi">
+          <div>K = Pд/P0<strong id="K">—</strong></div>
+          <div>Iφ<strong id="I">—</strong></div>
+          <div>Uвых<strong id="U">—</strong></div>
+          <div>Pд<strong id="Pd">—</strong></div>
+        </div>
+        <canvas id="chart" width="560" height="220"></canvas>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const cos2 = (deg) => Math.cos(deg * Math.PI / 180) ** 2;
+
+    function calculate() {
+      const P0 = Number($("P0").value) * 1e-3;
+      const theta = Number($("theta").value);
+      const tau_p = Number($("tau_p").value);
+      const tau_obj = Number($("tau_obj").value);
+      const phi = Number($("phi").value);
+      const tau_a = Number($("tau_a").value);
+      const eta_g = Number($("eta_g").value);
+      const S = Number($("S").value);
+      const RL = Number($("RL").value);
+
+      const t1 = tau_p * cos2(theta);
+      const P1 = P0 * t1;
+      const P2 = P1 * tau_obj;
+      const t3 = tau_a * cos2(phi);
+      const P3 = P2 * t3;
+      const Pd = P3 * eta_g;
+      const I = Pd * S;
+      const U = I * RL;
+      const K = Pd / P0;
+
+      const stages = [
+        ["Лазер P0", P0, 1],
+        ["После поляризатора P1", P1, t1],
+        ["После объекта P2", P2, tau_obj],
+        ["После анализатора P3", P3, t3],
+        ["На ФП Pд", Pd, eta_g],
+      ];
+
+      $("rows").innerHTML = stages.map(([n, p, t]) =>
+        `<tr><td>${n}</td><td>${(p * 1e3).toFixed(6)}</td><td>${t.toFixed(4)}</td></tr>`
+      ).join("");
+
+      $("K").textContent = `${(K * 100).toFixed(2)} %`;
+      $("I").textContent = `${(I * 1e6).toFixed(3)} мкА`;
+      $("U").textContent = `${(U * 1e3).toFixed(3)} мВ`;
+      $("Pd").textContent = `${(Pd * 1e3).toFixed(4)} мВт`;
+
+      drawChart(stages.map(s => s[1] * 1e3));
+    }
+
+    function drawChart(values) {
+      const c = $("chart");
+      const ctx = c.getContext("2d");
+      const w = c.width, h = c.height;
+      ctx.clearRect(0, 0, w, h);
+      const max = Math.max(...values, 1e-9);
+      const barW = w / (values.length * 1.5);
+      values.forEach((v, i) => {
+        const x = 30 + i * (barW * 1.4);
+        const bh = (v / max) * (h - 50);
+        const y = h - 30 - bh;
+        ctx.fillStyle = "#b73a22";
+        ctx.fillRect(x, y, barW, bh);
+        ctx.fillStyle = "#1c1a17";
+        ctx.font = "12px Segoe UI";
+        ctx.fillText(v.toFixed(3), x, y - 6);
+        ctx.fillText("P" + (i === 4 ? "д" : i), x + 8, h - 10);
+      });
+    }
+
+    $("calc").addEventListener("click", calculate);
+    ["P0","theta","tau_p","tau_obj","phi","tau_a","eta_g","S","RL"].forEach(id => {
+      $(id).addEventListener("input", calculate);
+    });
+    calculate();
+  </script>
+</body>
+</html>

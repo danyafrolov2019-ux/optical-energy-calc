@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>Энергетический расчёт оптической системы</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --line: #d2d2d7;
+      --blue: #0071e3;
+      --blue-soft: #e8f2fc;
+      --red: #c2413b;
+      --radius: 16px;
+      --safe-b: env(safe-area-inset-bottom, 0px);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.4;
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
+    header {
+      padding: 20px 16px 8px;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: clamp(1.25rem, 2.4vw, 1.7rem);
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      margin: 0 0 4px;
+    }
+    .lead { margin: 0; color: var(--muted); font-size: 0.95rem; max-width: 46rem; }
+    main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 16px calc(28px + var(--safe-b));
+      display: grid;
+      grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      main { grid-template-columns: minmax(0, 1fr); }
+    }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 16px;
+      min-width: 0;
+    }
+    .stack { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+    h2 { font-size: 1.05rem; margin: 0 0 4px; font-weight: 650; }
+    .hint { color: var(--muted); font-size: 0.85rem; margin: 0 0 10px; }
+    label.field { display: block; margin: 10px 0 4px; font-size: 0.8rem; color: var(--muted); }
+    input[type="search"], select, input[type="number"] {
+      width: 100%;
+      font: inherit;
+      font-size: 16px;
+      color: var(--text);
+      background: #f2f2f7;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 10px 12px;
+      min-height: 44px;
+    }
+    select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, #6e6e73 50%), linear-gradient(135deg, #6e6e73 50%, transparent 50%); background-position: calc(100% - 18px) 18px, calc(100% - 12px) 18px; background-size: 6px 6px, 6px 6px; background-repeat: no-repeat; padding-right: 32px; }
+    input:focus, select:focus { outline: 2px solid var(--blue); outline-offset: 1px; background: #fff; }
+    .pair-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+    @media (max-width: 520px) { .pair-row { grid-template-columns: minmax(0, 1fr); } }
+    .counts { color: var(--muted); font-size: 0.82rem; margin: 8px 0 0; }
+    .info { color: var(--muted); font-size: 0.85rem; margin: 10px 0 0; overflow-wrap: anywhere; }
+    .toggles { display: flex; flex-direction: column; gap: 8px; margin: 8px 0 4px; }
+    .toggle {
+      appearance: none;
+      border: 0;
+      border-radius: 12px;
+      min-height: 44px;
+      padding: 10px 14px;
+      font: inherit;
+      font-size: 16px;
+      text-align: left;
+      cursor: pointer;
+      background: var(--blue);
+      color: #fff;
+    }
+    .toggle.off { background: #e5e5ea; color: #3a3a3c; }
+    .slider { margin: 12px 0; }
+    .slider.off { opacity: 0.45; }
+    .slider-head { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; font-size: 0.9rem; }
+    .slider-head span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 36px;
+      background: transparent;
+      margin: 2px 0 0;
+      touch-action: pan-y;
+    }
+    input[type="range"]:focus { outline: none; }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 12px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--blue) var(--fill, 0%), #d2d2d7 var(--fill, 0%));
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 26px;
+      height: 26px;
+      margin-top: -7px;
+      border-radius: 50%;
+      background: #fff;
+      border: 2px solid var(--blue);
+      box-shadow: 0 1px 3px rgba(0,0,0,.18);
+    }
+    input[type="range"]::-moz-range-track {
+      height: 12px;
+      border-radius: 999px;
+      background: #d2d2d7;
+    }
+    input[type="range"]::-moz-range-progress {
+      height: 12px;
+      border-radius: 999px;
+      background: var(--blue);
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #fff;
+      border: 2px solid var(--blue);
+    }
+    .warn { color: var(--red); font-size: 0.85rem; min-height: 0; margin: 8px 0 0; }
+    button.ghost {
+      appearance: none;
+      border: 0;
+      background: var(--blue-soft);
+      color: var(--blue);
+      font: inherit;
+      font-size: 15px;
+      border-radius: 12px;
+      min-height: 44px;
+      padding: 8px 14px;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+    .metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .metric { background: #f5f5f7; border-radius: 12px; padding: 12px; min-width: 0; }
+    .metric b { display: block; font-size: clamp(1.15rem, 3vw, 1.45rem); font-weight: 650; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    .metric span { color: var(--muted); font-size: 0.78rem; }
+    .lam { margin: 10px 0 0; font-size: 0.9rem; }
+    .chain { margin: 6px 0 0; color: var(--muted); font-size: 0.85rem; overflow-wrap: anywhere; }
+    .scheme-h { width: 100%; height: auto; display: block; }
+    .scheme-v { display: none; }
+    @media (max-width: 720px) {
+      .scheme-h { display: none; }
+      .scheme-v { display: flex; flex-direction: column; gap: 0; }
+      .v-node { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; align-items: start; }
+      .v-rail { width: 18px; display: flex; flex-direction: column; align-items: center; min-height: 100%; }
+      .v-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--blue); flex: 0 0 auto; }
+      .v-line { width: 3px; flex: 1 1 auto; min-height: 18px; background: var(--blue); border-radius: 2px; }
+      .v-body { padding-bottom: 12px; min-width: 0; }
+      .v-body strong { display: block; }
+      .v-body span { color: var(--muted); font-size: 0.85rem; overflow-wrap: anywhere; }
+    }
+    .spec-tabs { display: flex; gap: 8px; margin-bottom: 8px; }
+    .spec-tabs button {
+      flex: 1;
+      min-height: 40px;
+      border-radius: 10px;
+      border: 0;
+      font: inherit;
+      font-size: 15px;
+      cursor: pointer;
+      background: #e5e5ea;
+      color: var(--muted);
+    }
+    .spec-tabs button.on { background: var(--card); color: var(--text); box-shadow: inset 0 0 0 1px var(--line); }
+    svg.plot { width: 100%; height: auto; display: block; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; padding: 8px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 550; font-size: 0.78rem; }
+    td:nth-child(n+2), th:nth-child(n+2) { text-align: right; white-space: nowrap; }
+    td:first-child { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Энергетический расчёт оптической системы</h1>
+    <p class="lead">Лазер, поляризатор, объект, анализатор и приёмник. Тот же расчёт, что в программе на компьютере: любой источник из каталога можно соединить с любым приёмником.</p>
+  </header>
+  <main>
+    <section class="card" id="controls">
+      <h2>Оптопара</h2>
+      <p class="hint">Поиск сужает списки. Готовая пара подставляет лазер и приёмник.</p>
+      <label class="field" for="find">Поиск по названию, длине волны или фирме</label>
+      <input id="find" type="search" enterkeyhint="search" autocomplete="off" />
+      <p class="counts" id="counts"></p>
+      <label class="field" for="pair">Готовая пара</label>
+      <select id="pair"></select>
+      <div class="pair-row">
+        <div>
+          <label class="field" for="laser">Лазер</label>
+          <select id="laser"></select>
+        </div>
+        <div>
+          <label class="field" for="det">Приёмник</label>
+          <select id="det"></select>
+        </div>
+      </div>
+      <p class="info" id="info"></p>
+
+      <h2 style="margin-top:18px">Что стоит в схеме</h2>
+      <div class="toggles">
+        <button type="button" class="toggle" id="tg-p" data-on="1">Поляризатор · в схеме</button>
+        <button type="button" class="toggle" id="tg-o" data-on="1">Объект · в схеме</button>
+        <button type="button" class="toggle" id="tg-a" data-on="1">Анализатор · в схеме</button>
+      </div>
+
+      <div id="sliders"></div>
+      <p class="warn" id="warn"></p>
+      <button type="button" class="ghost" id="reset">Сбросить углы и пропускания</button>
+    </section>
+
+    <div class="stack">
+      <section class="card">
+        <h2>Результат</h2>
+        <div class="metrics">
+          <div class="metric"><span>Мощность на приёмнике</span><b id="out-p">—</b></div>
+          <div class="metric"><span>Доля мощности</span><b id="out-k">—</b></div>
+          <div class="metric"><span>Фототок</span><b id="out-i">—</b></div>
+          <div class="metric"><span>Напряжение на нагрузке</span><b id="out-u">—</b></div>
+        </div>
+        <p class="lam" id="lam"></p>
+        <p class="chain" id="chain"></p>
+      </section>
+      <section class="card">
+        <h2>Схема</h2>
+        <svg class="scheme-h" id="scheme" viewBox="0 0 860 210" role="img" aria-label="Схема оптической системы"></svg>
+        <div class="scheme-v" id="scheme-v"></div>
+      </section>
+      <section class="card">
+        <h2>Спектр</h2>
+        <div class="spec-tabs">
+          <button type="button" id="tab-laser" class="on">Лазер</button>
+          <button type="button" id="tab-det">Приёмник</button>
+        </div>
+        <svg class="plot" id="plot" viewBox="0 0 640 240" role="img" aria-label="Спектр"></svg>
+        <p class="hint" id="spec-note"></p>
+      </section>
+      <section class="card">
+        <h2>Каскады</h2>
+        <table>
+          <thead><tr><th>Каскад</th><th>мВт</th><th>Доля этапа</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+  <script src="catalog.js"></script>
+  <script>
+    const C = window.CATALOG;
+    const lasers = Object.fromEntries(C.lasers.map(x => [x.id, x]));
+    const dets = Object.fromEntries(C.detectors.map(x => [x.id, x]));
+    const laserOrder = [...C.lasers].sort((a, b) => a.wavelength_nm - b.wavelength_nm || a.model.localeCompare(b.model, "ru"));
+    const detOrder = [...C.detectors].sort((a, b) => a.model.localeCompare(b.model, "ru"));
+
+    const state = {
+      laser: "CPS635R",
+      det: "DET36A2",
+      spec: "laser",
+      useP: true, useO: true, useA: true,
+      p0: 1.2, theta: 0, tauP: 0.8, tauO: 0.85, phi: 0, tauA: 0.8, eta: 1, rl: 50
+    };
+
+    const sliders = [
+      { id: "p0", key: "p0", title: "Мощность лазера, мВт", min: 0.05, max: 2500, step: 0.01, digits: 2 },
+      { id: "theta", key: "theta", title: "Угол лазер–поляризатор, °", min: 0, max: 90, step: 1, digits: 0, gate: "useP" },
+      { id: "tauP", key: "tauP", title: "Пропускание поляризатора", min: 0.05, max: 1, step: 0.01, digits: 2, gate: "useP" },
+      { id: "tauO", key: "tauO", title: "Пропускание объекта", min: 0.05, max: 1, step: 0.01, digits: 2, gate: "useO" },
+      { id: "phi", key: "phi", title: "Угол поляризатор–анализатор, °", min: 0, max: 90, step: 1, digits: 0, gate: "useA" },
+      { id: "tauA", key: "tauA", title: "Пропускание анализатора", min: 0.05, max: 1, step: 0.01, digits: 2, gate: "useA" },
+      { id: "eta", key: "eta", title: "Геометрия сбора на приёмник", min: 0.05, max: 1, step: 0.01, digits: 2 },
+      { id: "rl", key: "rl", title: "Нагрузка, Ом", min: 10, max: 10000, step: 1, digits: 0 }
+    ];
+
+    function interp(knots, x) {
+      if (!knots || x < knots[0][0] || x > knots[knots.length - 1][0]) return 0;
+      for (let i = 0; i < knots.length - 1; i++) {
+        const [x0, y0] = knots[i], [x1, y1] = knots[i + 1];
+        if (x0 <= x && x <= x1) return x1 === x0 ? y0 : y0 + (x - x0) / (x1 - x0) * (y1 - y0);
+      }
+      return 0;
+    }
+    function cos2(deg) { return Math.cos(deg * Math.PI / 180) ** 2; }
+    function wlColor(w) {
+      let r, g, b;
+      if (w < 380) { r = 0.45; g = 0.25; b = 0.95; }
+      else if (w > 780) { r = 0.55; g = 0.08; b = 0.12; }
+      else if (w < 440) { const t = (w - 380) / 60; r = 1 - t; g = 0; b = 1; }
+      else if (w < 490) { const t = (w - 440) / 50; r = 0; g = t; b = 1; }
+      else if (w < 510) { const t = (w - 490) / 20; r = 0; g = 1; b = 1 - t; }
+      else if (w < 580) { const t = (w - 510) / 70; r = t; g = 1; b = 0; }
+      else if (w < 645) { const t = (w - 580) / 65; r = 1; g = 1 - t; b = 0; }
+      else { r = 1; g = 0; b = 0; }
+      const c = v => Math.round(Math.min(1, v) * 255);
+      return `rgb(${c(r)},${c(g)},${c(b)})`;
+    }
+    function laserLabel(L) { return `${L.model}   ${Math.round(L.wavelength_nm)} нм   ${fmtNum(L.power_mW)} мВт`; }
+    function detLabel(D) { return `${D.model}   ${D.material}   ${D.range_nm[0]}–${D.range_nm[1]} нм`; }
+    function fmtNum(v) { return Number(v).toLocaleString("ru-RU", { maximumFractionDigits: 3 }); }
+    function fmtPower(mW) {
+      if (mW >= 100) return mW.toLocaleString("ru-RU", { maximumFractionDigits: 2 }) + " мВт";
+      if (mW >= 0.01) return mW.toLocaleString("ru-RU", { minimumFractionDigits: 4, maximumFractionDigits: 4 }) + " мВт";
+      return (mW * 1e3).toLocaleString("ru-RU", { maximumFractionDigits: 3 }) + " мкВт";
+    }
+    function fmtCurrent(A) {
+      const a = Math.abs(A);
+      if (a >= 1e-3) return (A * 1e3).toLocaleString("ru-RU", { maximumFractionDigits: 3 }) + " мА";
+      if (a >= 1e-6) return (A * 1e6).toLocaleString("ru-RU", { maximumFractionDigits: 3 }) + " мкА";
+      if (a >= 1e-9) return (A * 1e9).toLocaleString("ru-RU", { maximumFractionDigits: 2 }) + " нА";
+      return (A * 1e12).toLocaleString("ru-RU", { maximumFractionDigits: 1 }) + " пА";
+    }
+    function fmtVolt(V) {
+      const a = Math.abs(V);
+      if (a >= 1) return V.toLocaleString("ru-RU", { maximumFractionDigits: 3 }) + " В";
+      if (a >= 1e-3) return (V * 1e3).toLocaleString("ru-RU", { maximumFractionDigits: 2 }) + " мВ";
+      return (V * 1e6).toLocaleString("ru-RU", { maximumFractionDigits: 2 }) + " мкВ";
+    }
+
+    function calculate() {
+      const L = lasers[state.laser];
+      const D = dets[state.det];
+      const lam = L.wavelength_nm;
+      const S = interp(D.responsivity, lam);
+      let p = Math.max(state.p0, 0) * 1e-3;
+      const stages = [{ name: "Лазер", p, t: 1 }];
+      if (state.useP) { const t = clamp01(state.tauP) * cos2(state.theta); p *= t; stages.push({ name: "После поляризатора", p, t }); }
+      if (state.useO) { const t = clamp01(state.tauO); p *= t; stages.push({ name: "После объекта", p, t }); }
+      if (state.useA) { const t = clamp01(state.tauA) * cos2(state.phi); p *= t; stages.push({ name: "После анализатора", p, t }); }
+      const eta = clamp01(state.eta);
+      const Pd = p * eta;
+      stages.push({ name: "На фотоприёмнике", p: Pd, t: eta });
+      const I = Pd * S + D.dark_nA * 1e-9;
+      const U = I * Math.max(state.rl, 1);
+      const K = state.p0 > 0 ? Pd / (state.p0 * 1e-3) : 0;
+      return { L, D, lam, S, stages, Pd, I, U, K };
+    }
+    function clamp01(v) { return Math.min(1, Math.max(0, v)); }
+
+    function fillSelect(el, items, label, current) {
+      const q = document.getElementById("find").value.trim().toLowerCase();
+      const shown = items.filter(x => !q || label(x).toLowerCase().includes(q) || String(x.id).toLowerCase().includes(q));
+      el.innerHTML = "";
+      const list = shown.some(x => x.id === current) ? shown : [items.find(x => x.id === current), ...shown].filter(Boolean);
+      for (const x of list) {
+        const o = document.createElement("option");
+        o.value = x.id;
+        o.textContent = label(x);
+        el.appendChild(o);
+      }
+      el.value = current;
+    }
+
+    function renderControls() {
+      const q = document.getElementById("find").value.trim().toLowerCase();
+      const nL = laserOrder.filter(x => !q || laserLabel(x).toLowerCase().includes(q)).length;
+      const nD = detOrder.filter(x => !q || detLabel(x).toLowerCase().includes(q)).length;
+      document.getElementById("counts").textContent = `Источников ${nL} из ${laserOrder.length} · приёмников ${nD} из ${detOrder.length}`;
+      fillSelect(document.getElementById("laser"), laserOrder, laserLabel, state.laser);
+      fillSelect(document.getElementById("det"), detOrder, detLabel, state.det);
+      const pair = document.getElementById("pair");
+      const prev = pair.value;
+      pair.innerHTML = `<option value="">Свой набор</option>` + C.pairs.map(p => {
+        const L = lasers[p.laser], D = dets[p.detector];
+        return `<option value="${p.id}">${L.id} + ${D.id} · ${Math.round(L.wavelength_nm)} нм, ${fmtNum(L.power_mW)} мВт</option>`;
+      }).join("");
+      pair.value = C.pairs.some(p => p.id === prev && p.laser === state.laser && p.detector === state.det) ? prev : (C.pairs.find(p => p.laser === state.laser && p.detector === state.det)?.id || "");
+      for (const id of ["p", "o", "a"]) {
+        const on = id === "p" ? state.useP : id === "o" ? state.useO : state.useA;
+        const names = { p: "Поляризатор", o: "Объект", a: "Анализатор" };
+        const btn = document.getElementById("tg-" + id);
+        btn.dataset.on = on ? "1" : "0";
+        btn.classList.toggle("off", !on);
+        btn.textContent = `${names[id]} · ${on ? "в схеме" : "снят"}`;
+      }
+    }
+
+    function renderSliders() {
+      const box = document.getElementById("sliders");
+      if (!box.childElementCount) {
+        box.innerHTML = sliders.map(s => `
+          <div class="slider" data-key="${s.key}">
+            <div class="slider-head"><span>${s.title}</span><span data-val></span></div>
+            <input type="range" min="${s.min}" max="${s.max}" step="${s.step}" aria-label="${s.title}" />
+          </div>`).join("");
+        box.querySelectorAll("input").forEach(input => {
+          input.addEventListener("input", () => {
+            const key = input.parentElement.dataset.key;
+            state[key] = Number(input.value);
+            syncPairSelect();
+            paint();
+          });
+        });
+      }
+      for (const s of sliders) {
+        const wrap = box.querySelector(`[data-key="${s.key}"]`);
+        const input = wrap.querySelector("input");
+        const on = !s.gate || state[s.gate];
+        wrap.classList.toggle("off", !on);
+        input.disabled = !on;
+        if (document.activeElement !== input) input.value = state[s.key];
+        const fill = (Number(input.value) - s.min) / (s.max - s.min) * 100;
+        input.style.setProperty("--fill", fill + "%");
+        wrap.querySelector("[data-val]").textContent = Number(state[s.key]).toLocaleString("ru-RU", {
+          minimumFractionDigits: s.digits, maximumFractionDigits: s.digits
+        });
+      }
+    }
+
+    function syncPairSelect() {
+      const hit = C.pairs.find(p => p.laser === state.laser && p.detector === state.det);
+      document.getElementById("pair").value = hit ? hit.id : "";
+    }
+
+    function svgEl(name, attrs, text) {
+      const n = document.createElementNS("http://www.w3.org/2000/svg", name);
+      for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, String(v));
+      if (text != null) n.textContent = text;
+      return n;
+    }
+
+    function drawScheme(res) {
+      const svg = document.getElementById("scheme");
+      svg.replaceChildren();
+      const L = res.L, D = res.D;
+      const nodes = [{ k: "laser", t: L.id }];
+      if (state.useP) nodes.push({ k: "pol" });
+      if (state.useO) nodes.push({ k: "obj" });
+      if (state.useA) nodes.push({ k: "an" });
+      nodes.push({ k: "det", t: D.id });
+      const W = 860, H = 210, y = 78, margin = 78;
+      const xs = nodes.map((_, i) => margin + i * (W - 2 * margin) / Math.max(nodes.length - 1, 1));
+      const powers = res.stages.map(s => s.p);
+      const beam = wlColor(res.lam);
+      const p0 = Math.max(powers[0], 1e-15);
+      for (let i = 0; i < nodes.length - 1; i++) {
+        const f = Math.min(1, Math.max(0.12, powers[Math.min(i, powers.length - 1)] / p0));
+        const x0 = xs[i] + 40, x1 = xs[i + 1] - 40;
+        svg.append(svgEl("line", { x1: x0, y1: y, x2: x1, y2: y, stroke: beam, "stroke-width": 2 + 7 * f, "stroke-linecap": "round", opacity: 0.35 + 0.65 * f }));
+        svg.append(svgEl("text", { x: (x0 + x1) / 2, y: y - 16, "text-anchor": "middle", fill: "#6e6e73", "font-size": 13 }, (powers[i] * 1e3).toFixed(3) + " мВт"));
+      }
+      nodes.forEach((n, i) => {
+        const x = xs[i];
+        if (n.k === "laser") {
+          svg.append(svgEl("rect", { x: x - 30, y: y - 24, width: 60, height: 48, rx: 6, fill: "#1d1d1f" }));
+          svg.append(svgEl("circle", { cx: x + 22, cy: y, r: 6, fill: beam }));
+          svg.append(svgEl("text", { x, y: y + 46, "text-anchor": "middle", "font-size": 14, fill: "#1d1d1f" }, "Лазер"));
+          svg.append(svgEl("text", { x, y: y + 64, "text-anchor": "middle", "font-size": 12, fill: "#6e6e73" }, n.t));
+        } else if (n.k === "det") {
+          svg.append(svgEl("rect", { x: x - 8, y: y - 26, width: 52, height: 52, rx: 6, fill: "#1d1d1f" }));
+          svg.append(svgEl("text", { x: x + 18, y: y + 5, "text-anchor": "middle", fill: "#fff", "font-size": 14 }, "ФП"));
+          svg.append(svgEl("text", { x: x + 16, y: y + 46, "text-anchor": "middle", "font-size": 14, fill: "#1d1d1f" }, "Приёмник"));
+          svg.append(svgEl("text", { x: x + 16, y: y + 64, "text-anchor": "middle", "font-size": 12, fill: "#6e6e73" }, n.t));
+        } else if (n.k === "obj") {
+          svg.append(svgEl("rect", { x: x - 14, y: y - 28, width: 28, height: 56, rx: 4, fill: "#e8f2fc", stroke: "#0071e3", "stroke-width": 2 }));
+          svg.append(svgEl("text", { x, y: y + 46, "text-anchor": "middle", "font-size": 14 }, "Объект"));
+          svg.append(svgEl("text", { x, y: y + 64, "text-anchor": "middle", "font-size": 12, fill: "#6e6e73" }, "τ " + state.tauO.toFixed(2)));
+        } else {
+          const ang = (n.k === "pol" ? state.theta : state.theta + state.phi) * Math.PI / 180;
+          const color = n.k === "pol" ? "#0071e3" : "#5e5ce6";
+          svg.append(svgEl("ellipse", { cx: x, cy: y, rx: 14, ry: 30, fill: "#f4f8fd", stroke: color, "stroke-width": 2 }));
+          svg.append(svgEl("line", { x1: x - Math.sin(ang) * 22, y1: y + Math.cos(ang) * 22, x2: x + Math.sin(ang) * 22, y2: y - Math.cos(ang) * 22, stroke: color, "stroke-width": 2 }));
+          svg.append(svgEl("text", { x, y: y + 46, "text-anchor": "middle", "font-size": 14 }, n.k === "pol" ? "Поляризатор" : "Анализатор"));
+          svg.append(svgEl("text", { x, y: y + 64, "text-anchor": "middle", "font-size": 12, fill: "#6e6e73" }, (n.k === "pol" ? state.theta : state.phi).toFixed(0) + "°"));
+        }
+      });
+      const removed = [];
+      if (!state.useP) removed.push("поляризатор");
+      if (!state.useO) removed.push("объект");
+      if (!state.useA) removed.push("анализатор");
+      svg.append(svgEl("text", { x: 16, y: H - 12, fill: "#6e6e73", "font-size": 13 }, removed.length ? "Снято: " + removed.join(", ") : "Все элементы в схеме"));
+
+      const host = document.getElementById("scheme-v");
+      host.innerHTML = nodes.map((n, i) => {
+        const title = n.k === "laser" ? "Лазер" : n.k === "pol" ? "Поляризатор" : n.k === "obj" ? "Объект" : n.k === "an" ? "Анализатор" : "Приёмник";
+        const sub = n.k === "laser" ? `${L.model}, ${fmtPower(state.p0)}` : n.k === "det" ? D.model : n.k === "obj" ? `пропускание ${state.tauO.toFixed(2)}` : `угол ${(n.k === "pol" ? state.theta : state.phi).toFixed(0)}°`;
+        const power = i < powers.length ? fmtPower(powers[i] * 1e3) + " дальше по лучу" : "";
+        const last = i === nodes.length - 1;
+        return `<div class="v-node"><div class="v-rail"><div class="v-dot"></div>${last ? "" : `<div class="v-line"></div>`}</div><div class="v-body"><strong>${title}</strong><span>${sub}</span>${power ? `<div><span>${power}</span></div>` : ""}</div></div>`;
+      }).join("") + `<p class="hint">${removed.length ? "Снято: " + removed.join(", ") : "Все элементы в схеме"}</p>`;
+    }
+
+    function drawPlot(res) {
+      const svg = document.getElementById("plot");
+      svg.replaceChildren();
+      const L = res.L, D = res.D, lam0 = res.lam;
+      let x0, x1, pts, note, ylab;
+      if (state.spec === "laser") {
+        let half = Math.max(6, (L.linewidth_nm || 1) * 8);
+        if (L.wavelength_min_nm != null) half = Math.max(half, lam0 - L.wavelength_min_nm + 2, L.wavelength_max_nm - lam0 + 2);
+        x0 = lam0 - half; x1 = lam0 + half;
+        const sigma = Math.max(L.linewidth_nm || 0.05, 0.05) / 2.355;
+        pts = Array.from({ length: 200 }, (_, i) => {
+          const x = x0 + (x1 - x0) * i / 199;
+          return [x, Math.exp(-0.5 * ((x - lam0) / sigma) ** 2)];
+        });
+        note = `${L.model}: узкая линия около ${Math.round(lam0)} нм, типичная ширина порядка ${L.linewidth_nm} нм. Полоса min–max в паспорте — разброс между приборами, не ширина спектра одного лазера.`;
+        ylab = "отн.";
+      } else {
+        const knots = D.responsivity;
+        x0 = knots[0][0]; x1 = knots[knots.length - 1][0];
+        pts = Array.from({ length: 240 }, (_, i) => {
+          const x = x0 + (x1 - x0) * i / 239;
+          return [x, interp(knots, x)];
+        });
+        note = `${D.model} (${D.material}): рабочая полоса ${D.range_nm[0]}–${D.range_nm[1]} нм, пик ${D.peak_A_per_W} А/Вт на ${D.peak_nm} нм. На длине лазера S = ${res.S.toFixed(3)} А/Вт. Кривая типовая, по опорным точкам паспорта.`;
+        ylab = "А/Вт";
+      }
+      document.getElementById("spec-note").textContent = note;
+      const ymax = Math.max(...pts.map(p => p[1]), 1e-9);
+      const pl = 46, pr = 12, pt = 16, pb = 28, W = 640, H = 240;
+      const px = x => pl + (x - x0) / (x1 - x0) * (W - pl - pr);
+      const py = y => pt + (1 - y / (ymax * 1.08)) * (H - pt - pb);
+      svg.append(svgEl("line", { x1: pl, y1: pt, x2: pl, y2: H - pb, stroke: "#d2d2d7" }));
+      svg.append(svgEl("line", { x1: pl, y1: H - pb, x2: W - pr, y2: H - pb, stroke: "#d2d2d7" }));
+      svg.append(svgEl("text", { x: 8, y: pt + 10, fill: "#6e6e73", "font-size": 12 }, ylab));
+      const d = pts.map((p, i) => `${i ? "L" : "M"}${px(p[0]).toFixed(1)},${py(p[1]).toFixed(1)}`).join(" ");
+      const area = `M${px(pts[0][0]).toFixed(1)},${H - pb} ` + d + ` L${px(pts[pts.length - 1][0]).toFixed(1)},${H - pb} Z`;
+      svg.append(svgEl("path", { d: area, fill: "#0071e3", opacity: 0.12 }));
+      svg.append(svgEl("path", { d, fill: "none", stroke: "#0071e3", "stroke-width": 2 }));
+      if (x0 <= lam0 && lam0 <= x1) {
+        svg.append(svgEl("line", { x1: px(lam0), y1: pt, x2: px(lam0), y2: H - pb, stroke: "#c2413b", "stroke-dasharray": "4 3" }));
+        svg.append(svgEl("text", { x: px(lam0), y: pt + 12, "text-anchor": "middle", fill: "#c2413b", "font-size": 12 }, Math.round(lam0) + " нм"));
+      }
+      for (let i = 0; i < 5; i++) {
+        const x = x0 + (x1 - x0) * i / 4;
+        svg.append(svgEl("text", { x: px(x), y: H - 8, "text-anchor": "middle", fill: "#6e6e73", "font-size": 12 }, String(Math.round(x))));
+      }
+    }
+
+    function paint() {
+      renderControls();
+      renderSliders();
+      const res = calculate();
+      const L = res.L, D = res.D;
+      let span = "";
+      if (L.wavelength_min_nm != null) span = ` · разброс экземпляров ${L.wavelength_min_nm}–${L.wavelength_max_nm} нм`;
+      document.getElementById("info").textContent =
+        `${L.model} · ${L.kind} · линия около ${L.linewidth_nm} нм${span}. ${D.model} · ${D.material} · ${D.range_nm[0]}–${D.range_nm[1]} нм · пик ${D.peak_A_per_W} А/Вт на ${D.peak_nm} нм · ${D.area}`;
+      document.getElementById("out-p").textContent = fmtPower(res.Pd * 1e3);
+      document.getElementById("out-k").textContent = (res.K * 100).toLocaleString("ru-RU", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " %";
+      document.getElementById("out-i").textContent = fmtCurrent(res.I);
+      document.getElementById("out-u").textContent = fmtVolt(res.U);
+      document.getElementById("lam").textContent = `${Math.round(res.lam)} нм · чувствительность ${res.S.toFixed(3)} А/Вт`;
+      document.getElementById("chain").textContent = res.stages.map(s => s.name).join(" → ");
+      const warns = [];
+      if (res.lam < D.range_nm[0] || res.lam > D.range_nm[1] || res.S <= 0) warns.push("Длина волны лазера вне рабочей полосы приёмника: полезный фототок почти нулевой.");
+      if ((state.useP || state.useA) && (res.lam < 400 || res.lam > 700)) warns.push("Поляризатор LPVISE100-A рассчитан на 400–700 нм. На этой длине его пропускание другое.");
+      document.getElementById("warn").textContent = warns.join(" ");
+      document.getElementById("rows").innerHTML = res.stages.map(s =>
+        `<tr><td>${s.name}</td><td>${(s.p * 1e3).toLocaleString("ru-RU", { maximumFractionDigits: 4 })}</td><td>${s.t.toFixed(4)}</td></tr>`
+      ).join("");
+      drawScheme(res);
+      drawPlot(res);
+      document.getElementById("tab-laser").classList.toggle("on", state.spec === "laser");
+      document.getElementById("tab-det").classList.toggle("on", state.spec === "det");
+    }
+
+    document.getElementById("find").addEventListener("input", paint);
+    document.getElementById("laser").addEventListener("change", e => {
+      state.laser = e.target.value;
+      state.p0 = lasers[state.laser].power_mW;
+      syncPairSelect();
+      paint();
+    });
+    document.getElementById("det").addEventListener("change", e => { state.det = e.target.value; syncPairSelect(); paint(); });
+    document.getElementById("pair").addEventListener("change", e => {
+      const p = C.pairs.find(x => x.id === e.target.value);
+      if (!p) return;
+      state.laser = p.laser;
+      state.det = p.detector;
+      state.p0 = lasers[p.laser].power_mW;
+      paint();
+    });
+    for (const [id, key] of [["tg-p", "useP"], ["tg-o", "useO"], ["tg-a", "useA"]]) {
+      document.getElementById(id).addEventListener("click", () => { state[key] = !state[key]; paint(); });
+    }
+    document.getElementById("tab-laser").addEventListener("click", () => { state.spec = "laser"; paint(); });
+    document.getElementById("tab-det").addEventListener("click", () => { state.spec = "det"; paint(); });
+    document.getElementById("reset").addEventListener("click", () => {
+      Object.assign(state, { theta: 0, phi: 0, tauP: 0.8, tauO: 0.85, tauA: 0.8, eta: 1, rl: 50, useP: true, useO: true, useA: true });
+      paint();
+    });
+
+    const start = C.pairs.find(p => p.id === "p635r") || C.pairs[0];
+    state.laser = start.laser;
+    state.det = start.detector;
+    state.p0 = lasers[start.laser].power_mW;
+    paint();
+  </script>
+</body>
+</html>
