@@ -1,0 +1,1145 @@
+{
+  "docs": {
+    "S1337-1010BQ": {
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s1337_series_kspd1032e.pdf",
+      "kind": "паспорт",
+      "vendor": "Hamamatsu"
+    },
+    "S1337-1010BR": {
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s1337_series_kspd1032e.pdf",
+      "kind": "паспорт",
+      "vendor": "Hamamatsu"
+    },
+    "S1223": {
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s1223_series_kpin1050e.pdf",
+      "kind": "паспорт",
+      "vendor": "Hamamatsu"
+    },
+    "S2281": {
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s2281_series_kspd1044e.pdf",
+      "kind": "паспорт",
+      "vendor": "Hamamatsu"
+    },
+    "G12180-010A": {
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/g12180_series_kird1121e.pdf",
+      "kind": "паспорт",
+      "vendor": "Hamamatsu"
+    },
+    "G12180-020A": {
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/g12180_series_kird1121e.pdf",
+      "kind": "паспорт",
+      "vendor": "Hamamatsu"
+    },
+    "G12180-050A": {
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/g12180_series_kird1121e.pdf",
+      "kind": "паспорт",
+      "vendor": "Hamamatsu"
+    },
+    "R-30972": {
+      "url": "https://api.p1.mks.com/medias/sys_master/images/images/h58/hf1/9213571760158/DS-10920-HeNe-Laser.pdf",
+      "kind": "паспорт",
+      "vendor": "Newport"
+    },
+    "HL6320G": {
+      "url": "https://www.ushio.co.jp/jp/products/product_file/file/UIE_DS_HL6320G.pdf",
+      "kind": "паспорт",
+      "vendor": "Ushio"
+    },
+    "OBIS-375LX-16": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-375LX-50": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-405LX-50": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-405LX-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-413LX-140": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-413LX-200": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-413LX-250": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-413LX-365": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-422LX-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-445LX-75": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-445LX-365": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-458LX-75": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-458LX-365": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-473LX-75": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-473LX-200": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-488LX-50": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-488LX-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-488LX-150": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-488LS-20": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-488LS-60": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-488LS-80": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-488LS-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-488LS-150": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-488LS-200": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-505LX-50": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-505LS-30": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-505LS-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-505LS-150": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-514LX-40": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-514LS-20": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-514LS-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-514LS-150": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-522LX-40": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-532LS-20": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-532LS-50": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-532LS-80": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-532LS-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-532LS-150": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-532LS-200": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-552LS-20": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-552LS-60": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-552LS-80": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-552LS-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-552LS-150": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-561LS-20": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-561LS-50": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-561LS-80": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-561LS-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-561LS-150": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-561LS-200": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-594LS-20": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-594LS-60": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-594LS-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-633LX-70": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-637LX-140": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-637LX-160": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-640LX-40": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-640LX-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-647LX-120": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-660LX-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-685LX-40": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-690LX-160": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-730LX-30": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-750LX-20": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-785LX-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-808LX-150": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-980LX-100": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "OBIS-980LX-150": {
+      "url": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "kind": "паспорт семейства",
+      "vendor": "Coherent"
+    },
+    "CPS405": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps405/qtn004380-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN004380-S01.pdf"
+    },
+    "CPS450": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps450/qtn005690-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN005690-S01.pdf"
+    },
+    "CPS520": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps520/qtn005693-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN005693-S01.pdf"
+    },
+    "CPS532": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps532/22442-s01.pdf",
+      "kind": "паспорт",
+      "file": "22442-S01.pdf"
+    },
+    "CPS532-C2": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps532-c2/qtn004783-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN004783-S01.pdf"
+    },
+    "CPS635R": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps635r/qtn010326-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN010326-S01.pdf"
+    },
+    "CPS635": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps635/qtn010759-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN010759-S01.pdf"
+    },
+    "CPS650F": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps650f/qtn005696-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN005696-S01.pdf"
+    },
+    "CPS670F": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps670f/qtn005697-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN005697-S01.pdf"
+    },
+    "CPS780S": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps780s/qtn005698-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN005698-S01.pdf"
+    },
+    "CPS850": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps850/qtn005703-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN005703-S01.pdf"
+    },
+    "CPS980": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps980/qtn005705-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN005705-S01.pdf"
+    },
+    "CPS980S": {
+      "url": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps980s/qtn005706-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN005706-S01.pdf"
+    },
+    "HNLS008L": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hn/hnl/hnls008l/22152-s01.pdf",
+      "kind": "паспорт",
+      "file": "22152-S01.pdf"
+    },
+    "HNL020LB": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hn/hnl/hnl020lb/doc-104375.pdf",
+      "kind": "руководство",
+      "file": "DOC-104375.pdf"
+    },
+    "L405P20": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l4/l40/l405p20/qtn009848-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN009848-S01.pdf"
+    },
+    "L450G2": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l4/l45/l450g2/qtn055368-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN055368-S01.pdf"
+    },
+    "L473P100": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l4/l47/l473p100/qtn017277-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN017277-S01.pdf"
+    },
+    "L488P60": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l4/l48/l488p60/qtn008440-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN008440-S01.pdf"
+    },
+    "L505P30": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l5/l50/l505p30/doc-102837.pdf",
+      "kind": "паспорт",
+      "file": "DOC-102837.pdf"
+    },
+    "L515A1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l5/l51/l515a1/qtn035674-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN035674-S01.pdf"
+    },
+    "L520P50": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l5/l52/l520p50/qtn010002-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN010002-S01.pdf"
+    },
+    "L635P5": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l635p5/qtn007849-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007849-S01.pdf"
+    },
+    "HL6322G": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6322g/ttn091201-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN091201-S01.pdf"
+    },
+    "HL63163DG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl63163dg/qtn007269-m01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007269-M01.pdf"
+    },
+    "L638P040": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l638p040/21205-s01.pdf",
+      "kind": "паспорт",
+      "file": "21205-S01.pdf"
+    },
+    "L650P007": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l65/l650p007/21024-s01.pdf",
+      "kind": "паспорт",
+      "file": "21024-S01.pdf"
+    },
+    "L658P040": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l65/l658p040/21158-s01.pdf",
+      "kind": "паспорт",
+      "file": "21158-S01.pdf"
+    },
+    "L780P010": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l7/l78/l780p010/11908-s01.pdf",
+      "kind": "паспорт",
+      "file": "11908-S01.pdf"
+    },
+    "L850P010": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l850p010/11910-s01.pdf",
+      "kind": "паспорт",
+      "file": "11910-S01.pdf"
+    },
+    "L850P030": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l850p030/11914-s01.pdf",
+      "kind": "паспорт",
+      "file": "11914-S01.pdf"
+    },
+    "L980P010": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l9/l98/l980p010/11916-s01.pdf",
+      "kind": "паспорт",
+      "file": "11916-S01.pdf"
+    },
+    "L980P030": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l9/l98/l980p030/11917-s01.pdf",
+      "kind": "паспорт",
+      "file": "11917-S01.pdf"
+    },
+    "L375P70MLD": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l3/l37/l375p70mld/qtn009283-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN009283-S01.pdf"
+    },
+    "L404P400M": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l4/l40/l404p400m/qtn007982-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007982-S01.pdf"
+    },
+    "DL5146-101S": {
+      "url": "https://media.thorlabs.com/globalassets/items/d/dl/dl5/dl5146-101s/22085-m01.pdf",
+      "kind": "паспорт",
+      "file": "22085-M01.pdf"
+    },
+    "L405A1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l4/l40/l405a1/qtn055346-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN055346-S01.pdf"
+    },
+    "L405G1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l4/l40/l405g1/qtn020666-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN020666-S01.pdf"
+    },
+    "L450G3": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l4/l45/l450g3/qtn055369-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN055369-S01.pdf"
+    },
+    "L450P1600MM": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l4/l45/l450p1600mm/qtn010215-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN010215-S01.pdf"
+    },
+    "L514A2": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l5/l51/l514a2/doc-102943.pdf",
+      "kind": "паспорт",
+      "file": "DOC-102943.pdf"
+    },
+    "L520A1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l5/l52/l520a1/qtn055434-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN055434-S01.pdf"
+    },
+    "PL520": {
+      "url": "https://media.thorlabs.com/globalassets/items/p/pl/pl5/pl520/qtn007187-m01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007187-M01.pdf"
+    },
+    "L520A2": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l5/l52/l520a2/qtn055435-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN055435-S01.pdf"
+    },
+    "L528A1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l5/l52/l528a1/doc-104973.pdf",
+      "kind": "паспорт",
+      "file": "DOC-104973.pdf"
+    },
+    "DJ532-10": {
+      "url": "https://media.thorlabs.com/globalassets/items/d/dj/dj5/dj532-10/22440-s01.pdf",
+      "kind": "паспорт",
+      "file": "22440-S01.pdf"
+    },
+    "DJ532-40": {
+      "url": "https://media.thorlabs.com/globalassets/items/d/dj/dj5/dj532-40/22441-s01.pdf",
+      "kind": "паспорт",
+      "file": "22441-S01.pdf"
+    },
+    "HL6312G": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6312g/ttn028805-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN028805-S01.pdf"
+    },
+    "L637P5": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l637p5/qtn007847-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007847-S01.pdf"
+    },
+    "HL63142DG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl63142dg/qtn007267-m01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007267-M01.pdf"
+    },
+    "HL63133DG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl63133dg/21755-m01.pdf",
+      "kind": "паспорт",
+      "file": "21755-M01.pdf"
+    },
+    "HL6388MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6388mg/21338-s01.pdf",
+      "kind": "паспорт",
+      "file": "21338-S01.pdf"
+    },
+    "L637G1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l637g1/qtn037441-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN037441-S01.pdf"
+    },
+    "L638P150": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l638p150/qtn016065-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN016065-S01.pdf"
+    },
+    "L638P200": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l638p200/qtn017281-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN017281-S01.pdf"
+    },
+    "L638P700M": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l638p700m/qtn007880-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007880-S01.pdf"
+    },
+    "HL6358MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6358mg/ttn006172-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN006172-S01.pdf"
+    },
+    "HL6323MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6323mg/ttn006174-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN006174-S01.pdf"
+    },
+    "HL6362MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6362mg/ttn091203-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN091203-S01.pdf"
+    },
+    "HL6364DG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6364dg/ttn006152-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN006152-S01.pdf"
+    },
+    "HL6366DG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6366dg/ttn006153-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN006153-S01.pdf"
+    },
+    "HL6385DG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6385dg/ttn006154-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN006154-S01.pdf"
+    },
+    "HL6501MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6501mg/ttn006161-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN006161-S01.pdf"
+    },
+    "HL6544FM": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6544fm/21761-m01.pdf",
+      "kind": "паспорт",
+      "file": "21761-M01.pdf"
+    },
+    "HL6545MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6545mg/19406-m01.pdf",
+      "kind": "паспорт",
+      "file": "19406-M01.pdf"
+    },
+    "L660P120": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l66/l660p120/qtn007819-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007819-S01.pdf"
+    },
+    "L670VH1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l6/l67/l670vh1/qtn040036-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN040036-S01.pdf"
+    },
+    "HL6748MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6748mg/qtn007257-m01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007257-M01.pdf"
+    },
+    "HL6714G": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6714g/8931-m01.pdf",
+      "kind": "паспорт",
+      "file": "8931-M01.pdf"
+    },
+    "HL6756MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6756mg/ttn026313-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN026313-S01.pdf"
+    },
+    "HL6750MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6750mg/ttn006155-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN006155-S01.pdf"
+    },
+    "HL6738MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6738mg/ttn091213-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN091213-S01.pdf"
+    },
+    "HL7001MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl7/hl7001mg/ttn006156-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN006156-S01.pdf"
+    },
+    "HL7302MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl7/hl7302mg/ttn008574-s01.pdf",
+      "kind": "паспорт",
+      "file": "TTN008574-S01.pdf"
+    },
+    "L760VH1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l7/l76/l760vh1/qtn048237-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN048237-S01.pdf"
+    },
+    "L763VH1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l7/l76/l763vh1/qtn048238-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN048238-S01.pdf"
+    },
+    "L785P5": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l7/l78/l785p5/qtn007821-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007821-S01.pdf"
+    },
+    "L785P25": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l7/l78/l785p25/qtn007824-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007824-S01.pdf"
+    },
+    "L785P090": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l7/l78/l785p090/21159-s01.pdf",
+      "kind": "паспорт",
+      "file": "21159-S01.pdf"
+    },
+    "LD785-SEV300": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/ld/ld7/ld785-sev300/qtn008231-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN008231-S01.pdf"
+    },
+    "LD785-SH300": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/ld/ld7/ld785-sh300/qtn004327-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN004327-S01.pdf"
+    },
+    "LD785-SE400": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/ld/ld7/ld785-se400/qtn005669-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN005669-S01.pdf"
+    },
+    "L795VH1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l7/l79/l795vh1/qtn040037-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN040037-S01.pdf"
+    },
+    "M9-808-0150": {
+      "url": "https://media.thorlabs.com/globalassets/items/m/m9/m9-/m9-808-0150/21530-s01.pdf",
+      "kind": "паспорт",
+      "file": "21530-S01.pdf"
+    },
+    "L808P200": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l80/l808p200/11912-s01.pdf",
+      "kind": "паспорт",
+      "file": "11912-S01.pdf"
+    },
+    "L808H1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l80/l808h1/qtn044758-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN044758-S01.pdf"
+    },
+    "L808P500MM": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l80/l808p500mm/doc-105516.pdf",
+      "kind": "паспорт",
+      "file": "DOC-105516.pdf"
+    },
+    "LD808-SE500": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld808-se500/qtn010873-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN010873-S01.pdf"
+    },
+    "LD808-SEV500": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld808-sev500/qtn015323-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN015323-S01.pdf"
+    },
+    "L808P1000MM": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l80/l808p1000mm/qtn010697-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN010697-S01.pdf"
+    },
+    "L820P100": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l82/l820p100/qtn016291-s01.pdf",
+      "kind": "паспорт",
+      "file": "qtn016291-S01.pdf"
+    },
+    "L820P200": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l82/l820p200/qtn016290-s01.pdf",
+      "kind": "паспорт",
+      "file": "qtn016290-S01.pdf"
+    },
+    "HL8338MG": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hl/hl8/hl8338mg/21207-s01.pdf",
+      "kind": "паспорт",
+      "file": "21207-S01.pdf"
+    },
+    "L830H1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l83/l830h1/qtn042516-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN042516-S01.pdf"
+    },
+    "LD830-SE650": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld830-se650/qtn015933-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN015933-S01.pdf"
+    },
+    "LD830-MA1W": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld830-ma1w/qtn004367-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN004367-S01.pdf"
+    },
+    "LD830-ME2W": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld830-me2w/qtn010232-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN010232-S01.pdf"
+    },
+    "L840P200": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l84/l840p200/qtn017293-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN017293-S01.pdf"
+    },
+    "L850VH1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l850vh1/qtn042040-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN042040-S01.pdf"
+    },
+    "L852P50": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l852p50/qtn007843-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007843-S01.pdf"
+    },
+    "L852P100": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l852p100/qtn007837-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007837-S01.pdf"
+    },
+    "L852P150": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l852p150/qtn007840-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007840-S01.pdf"
+    },
+    "L852SEV1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l852sev1/qtn053394-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN053394-S01.pdf"
+    },
+    "L852H1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l852h1/qtn042501-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN042501-S01.pdf"
+    },
+    "LD852-SE600": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld852-se600/qtn015677-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN015677-S01.pdf"
+    },
+    "LD852-SEV600": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld852-sev600/qtn015883-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN015883-S01.pdf"
+    },
+    "L880P010": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l88/l880p010/qtn007749-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007749-S01.pdf"
+    },
+    "L895VH1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l8/l89/l895vh1/qtn040038-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN040038-S01.pdf"
+    },
+    "L904P010": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l9/l90/l904p010/qtn006283-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN006283-S01.pdf"
+    },
+    "M9-940-0200": {
+      "url": "https://media.thorlabs.com/globalassets/items/m/m9/m9-/m9-940-0200/21538-m01.pdf",
+      "kind": "паспорт",
+      "file": "21538-M01.pdf"
+    },
+    "L960H1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l9/l96/l960h1/qtn042877-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN042877-S01.pdf"
+    },
+    "L976SEV1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l9/l97/l976sev1/qtn052469-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN052469-S01.pdf"
+    },
+    "L980P100A": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l9/l98/l980p100a/qtn007961-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007961-S01.pdf"
+    },
+    "L980H1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l9/l98/l980h1/qtn041784-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN041784-S01.pdf"
+    },
+    "L980P200": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l9/l98/l980p200/qtn007936-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN007936-S01.pdf"
+    },
+    "M9-A64-0200": {
+      "url": "https://media.thorlabs.com/globalassets/items/m/m9/m9-/m9-a64-0200/21542-s01.pdf",
+      "kind": "паспорт",
+      "file": "21542-S01.pdf"
+    },
+    "L1064H1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l10/l1064h1/qtn043811-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN043811-S01.pdf"
+    },
+    "L1064H2": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l10/l1064h2/qtn044886-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN044886-S01.pdf"
+    },
+    "L1270P5DFB": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l12/l1270p5dfb/qtn052575-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN052575-S01.pdf"
+    },
+    "L1290P5DFB": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l12/l1290p5dfb/qtn052576-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN052576-S01.pdf"
+    },
+    "L1310P5DFB": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l13/l1310p5dfb/qtn010039-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN010039-S01.pdf"
+    },
+    "FPL1053T": {
+      "url": "https://media.thorlabs.com/globalassets/items/f/fp/fpl/fpl1053t/19702-s01.pdf",
+      "kind": "паспорт",
+      "file": "19702-S01.pdf"
+    },
+    "L1310G1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l13/l1310g1/qtn024012-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN024012-S01.pdf"
+    },
+    "L1330P5DFB": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l13/l1330p5dfb/qtn052577-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN052577-S01.pdf"
+    },
+    "L1370G1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l13/l1370g1/qtn025270-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN025270-S01.pdf"
+    },
+    "L1450G1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l14/l1450g1/qtn025271-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN025271-S01.pdf"
+    },
+    "L1470P5DFB": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l14/l1470p5dfb/qtn053260-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN053260-S01.pdf"
+    },
+    "L1480G1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l14/l1480g1/qtn025272-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN025272-S01.pdf"
+    },
+    "L1490P5DFB": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l14/l1490p5dfb/qtn053261-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN053261-S01.pdf"
+    },
+    "L1510P5DFB": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1510p5dfb/qtn053262-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN053262-S01.pdf"
+    },
+    "L1530P5DFB": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1530p5dfb/qtn053264-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN053264-S01.pdf"
+    },
+    "L1550P5DFB": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1550p5dfb/qtn010037-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN010037-S01.pdf"
+    },
+    "ML925B45F": {
+      "url": "https://media.thorlabs.com/globalassets/items/m/ml/ml9/ml925b45f/15839-m01.pdf",
+      "kind": "паспорт",
+      "file": "15839-M01.pdf"
+    },
+    "FPL1055T": {
+      "url": "https://media.thorlabs.com/globalassets/items/f/fp/fpl/fpl1055t/19704-s01.pdf",
+      "kind": "паспорт",
+      "file": "19704-S01.pdf"
+    },
+    "L1550G1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1550g1/qtn025273-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN025273-S01.pdf"
+    },
+    "DFB1550T": {
+      "url": "https://media.thorlabs.com/globalassets/items/d/df/dfb/dfb1550t/doc-101787.pdf",
+      "kind": "паспорт",
+      "file": "DOC-101787.pdf"
+    },
+    "L1570P5DFB": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1570p5dfb/qtn053265-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN053265-S01.pdf"
+    },
+    "L1575G1": {
+      "url": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1575g1/qtn025274-s01.pdf",
+      "kind": "паспорт",
+      "file": "QTN025274-S01.pdf"
+    },
+    "FPL1054T": {
+      "url": "https://media.thorlabs.com/globalassets/items/f/fp/fpl/fpl1054t/19703-s01.pdf",
+      "kind": "паспорт",
+      "file": "19703-S01.pdf"
+    },
+    "DFB1642T": {
+      "url": "https://media.thorlabs.com/globalassets/items/d/df/dfb/dfb1642t/doc-101788.pdf",
+      "kind": "паспорт",
+      "file": "DOC-101788.pdf"
+    },
+    "DFB1650T": {
+      "url": "https://media.thorlabs.com/globalassets/items/d/df/dfb/dfb1650t/doc-101789.pdf",
+      "kind": "паспорт",
+      "file": "DOC-101789.pdf"
+    },
+    "FPL1059T": {
+      "url": "https://media.thorlabs.com/globalassets/items/f/fp/fpl/fpl1059t/19705-s01.pdf",
+      "kind": "паспорт",
+      "file": "19705-S01.pdf"
+    },
+    "DFB1654T": {
+      "url": "https://media.thorlabs.com/globalassets/items/d/df/dfb/dfb1654t/doc-101790.pdf",
+      "kind": "паспорт",
+      "file": "DOC-101790.pdf"
+    },
+    "DET36A2": {
+      "url": "https://media.thorlabs.com/globalassets/items/d/de/det/det36a2/ttn134189-d02.pdf",
+      "kind": "руководство",
+      "file": "TTN134189-D02.pdf"
+    },
+    "DET10A2": {
+      "url": "https://media.thorlabs.com/globalassets/items/d/de/det/det10a2/ttn133878-d02.pdf",
+      "kind": "руководство",
+      "file": "TTN133878-D02.pdf"
+    },
+    "DET10N2": {
+      "url": "https://media.thorlabs.com/globalassets/items/d/de/det/det10n2/ttn134071-d02.pdf",
+      "kind": "руководство",
+      "file": "TTN134071-D02.pdf"
+    },
+    "FDS100": {
+      "url": "https://media.thorlabs.com/globalassets/items/f/fd/fds/fds100/0637-s01.pdf",
+      "kind": "паспорт",
+      "file": "0637-S01.pdf"
+    },
+    "FDS010": {
+      "url": "https://media.thorlabs.com/globalassets/items/f/fd/fds/fds010/0636-s01.pdf",
+      "kind": "паспорт",
+      "file": "0636-S01.pdf"
+    },
+    "SM05PD1A": {
+      "url": "https://media.thorlabs.com/globalassets/items/s/sm/sm0/sm05pd1a/8770-s01.pdf",
+      "kind": "паспорт",
+      "file": "8770-S01.pdf"
+    },
+    "HNL050LB": {
+      "url": "https://media.thorlabs.com/globalassets/items/h/hn/hnl/hnl020lb/doc-104375.pdf",
+      "kind": "руководство",
+      "file": "DOC-104375.pdf"
+    },
+    "FGA21": {
+      "url": "https://media.thorlabs.com/globalassets/items/f/fg/fga/fga21-cal/13847-s01.pdf",
+      "kind": "паспорт",
+      "file": "13847-S01.pdf"
+    }
+  },
+  "missing": []
+}

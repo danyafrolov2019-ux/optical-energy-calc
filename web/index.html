@@ -192,6 +192,17 @@
     th { color: var(--muted); font-weight: 550; font-size: 0.78rem; }
     td:nth-child(n+2), th:nth-child(n+2) { text-align: right; white-space: nowrap; }
     td:first-child { overflow-wrap: anywhere; }
+    .pair-list { max-height: 280px; overflow: auto; border: 1px solid var(--line); border-radius: 12px; margin-top: 6px; }
+    .pair-row-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+    .pair-row-item:last-child { border-bottom: 0; }
+    .pair-row-item.on { background: #e8f2fc; }
+    .pair-pick { appearance: none; border: 0; background: transparent; text-align: left; font: inherit; font-size: 14px; color: var(--text); cursor: pointer; padding: 4px 0; min-width: 0; overflow-wrap: anywhere; }
+    .pdfs { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+    .pdfs a { color: var(--blue); font-size: 13px; text-decoration: none; white-space: nowrap; }
+    .lib { display: flex; flex-direction: column; gap: 6px; }
+    .lib a { color: var(--blue); text-decoration: none; overflow-wrap: anywhere; }
+    .formula { margin: 0; color: var(--text); font-size: 0.92rem; }
+    .formula p { margin: 0 0 8px; }
   </style>
 </head>
 <body>
@@ -206,8 +217,9 @@
       <label class="field" for="find">Поиск по названию, длине волны или фирме</label>
       <input id="find" type="search" enterkeyhint="search" autocomplete="off" />
       <p class="counts" id="counts"></p>
-      <label class="field" for="pair">Готовая пара</label>
-      <select id="pair"></select>
+      <p class="field">Готовая пара. Справа PDF паспорта лазера и приёмника</p>
+      <div class="pair-list" id="pair-list"></div>
+      <p class="hint" id="pair-now"></p>
       <div class="pair-row">
         <div>
           <label class="field" for="laser">Лазер</label>
@@ -257,6 +269,14 @@
         </div>
         <svg class="plot" id="plot" viewBox="0 0 640 240" role="img" aria-label="Спектр"></svg>
         <p class="hint" id="spec-note"></p>
+      </section>
+      <section class="card">
+        <h2>Как считается</h2>
+        <div class="formula" id="how"></div>
+      </section>
+      <section class="card">
+        <h2>Паспорта приёмников</h2>
+        <div class="lib" id="det-lib"></div>
       </section>
       <section class="card">
         <h2>Каскады</h2>
@@ -379,13 +399,28 @@
       document.getElementById("counts").textContent = `Источников ${nL} из ${laserOrder.length} · приёмников ${nD} из ${detOrder.length}`;
       fillSelect(document.getElementById("laser"), laserOrder, laserLabel, state.laser);
       fillSelect(document.getElementById("det"), detOrder, detLabel, state.det);
-      const pair = document.getElementById("pair");
-      const prev = pair.value;
-      pair.innerHTML = `<option value="">Свой набор</option>` + C.pairs.map(p => {
+      const list = document.getElementById("pair-list");
+      list.innerHTML = C.pairs.filter(p => {
         const L = lasers[p.laser], D = dets[p.detector];
-        return `<option value="${p.id}">${L.id} + ${D.id} · ${Math.round(L.wavelength_nm)} нм, ${fmtNum(L.power_mW)} мВт</option>`;
-      }).join("");
-      pair.value = C.pairs.some(p => p.id === prev && p.laser === state.laser && p.detector === state.det) ? prev : (C.pairs.find(p => p.laser === state.laser && p.detector === state.det)?.id || "");
+        const text = `${L.id} ${D.id} ${L.model} ${D.model} ${L.wavelength_nm}`.toLowerCase();
+        return !q || text.includes(q);
+      }).map(p => {
+        const L = lasers[p.laser], D = dets[p.detector];
+        const on = p.laser === state.laser && p.detector === state.det;
+        return `<div class="pair-row-item${on ? " on" : ""}">
+          <button type="button" class="pair-pick" data-pair="${p.id}">${L.id} + ${D.id} · ${Math.round(L.wavelength_nm)} нм, ${fmtNum(L.power_mW)} мВт</button>
+          <div class="pdfs">${pdfLink(L, "лазер")}${pdfLink(D, "приёмник")}</div>
+        </div>`;
+      }).join("") || `<p class="hint" style="padding:10px">По этому поиску готовых пар нет. Лазер и приёмник можно выбрать ниже.</p>`;
+      list.querySelectorAll("[data-pair]").forEach(btn => btn.addEventListener("click", () => {
+        const p = C.pairs.find(x => x.id === btn.dataset.pair);
+        state.laser = p.laser;
+        state.det = p.detector;
+        state.p0 = lasers[p.laser].power_mW;
+        paint();
+      }));
+      const Lnow = lasers[state.laser], Dnow = dets[state.det];
+      document.getElementById("pair-now").innerHTML = `Сейчас: ${Lnow.model} и ${Dnow.model}. ${pdfLink(Lnow, "лазера")} ${pdfLink(Dnow, "приёмника")}`;
       for (const id of ["p", "o", "a"]) {
         const on = id === "p" ? state.useP : id === "o" ? state.useO : state.useA;
         const names = { p: "Поляризатор", o: "Объект", a: "Анализатор" };
@@ -428,10 +463,13 @@
       }
     }
 
-    function syncPairSelect() {
-      const hit = C.pairs.find(p => p.laser === state.laser && p.detector === state.det);
-      document.getElementById("pair").value = hit ? hit.id : "";
+    function pdfLink(item, label) {
+      if (!item.datasheet) return "";
+      const kind = item.datasheet_kind && item.datasheet_kind !== "паспорт" ? ` (${item.datasheet_kind})` : "";
+      return `<a href="${item.datasheet}" target="_blank" rel="noopener">PDF ${label}${kind}</a>`;
     }
+
+    function syncPairSelect() {}
 
     function svgEl(name, attrs, text) {
       const n = document.createElementNS("http://www.w3.org/2000/svg", name);
@@ -575,6 +613,20 @@
       drawPlot(res);
       document.getElementById("tab-laser").classList.toggle("on", state.spec === "laser");
       document.getElementById("tab-det").classList.toggle("on", state.spec === "det");
+      const bits = [`P0 = ${fmtNum(state.p0)} мВт`];
+      if (state.useP) bits.push(`после поляризатора × ${state.tauP.toFixed(2)} × cos²(${state.theta.toFixed(0)}°)`);
+      if (state.useO) bits.push(`после объекта × ${state.tauO.toFixed(2)}`);
+      if (state.useA) bits.push(`после анализатора × ${state.tauA.toFixed(2)} × cos²(${state.phi.toFixed(0)}°)`);
+      bits.push(`на приёмнике × ${state.eta.toFixed(2)}`);
+      document.getElementById("how").innerHTML =
+        `<p>Мощность на каждом шаге умножается на долю, которая проходит дальше. Снятый элемент из цепочки выпадает, его доля равна 1.</p>
+         <p>${bits.join(" → ")}.</p>
+         <p>Доля мощности = мощность на приёмнике / мощность лазера.</p>
+         <p>Фототок = мощность на приёмнике × чувствительность на длине волны лазера + темновой ток. Чувствительность берётся с кривой паспорта приёмника.</p>
+         <p>Напряжение = фототок × сопротивление нагрузки.</p>`;
+      document.getElementById("det-lib").innerHTML = detOrder.map(D =>
+        `<div>${D.model}: ${pdfLink(D, "паспорт")}</div>`
+      ).join("");
     }
 
     document.getElementById("find").addEventListener("input", paint);
@@ -585,14 +637,6 @@
       paint();
     });
     document.getElementById("det").addEventListener("change", e => { state.det = e.target.value; syncPairSelect(); paint(); });
-    document.getElementById("pair").addEventListener("change", e => {
-      const p = C.pairs.find(x => x.id === e.target.value);
-      if (!p) return;
-      state.laser = p.laser;
-      state.det = p.detector;
-      state.p0 = lasers[p.laser].power_mW;
-      paint();
-    });
     for (const [id, key] of [["tg-p", "useP"], ["tg-o", "useO"], ["tg-a", "useA"]]) {
       document.getElementById(id).addEventListener("click", () => { state[key] = !state[key]; paint(); });
     }

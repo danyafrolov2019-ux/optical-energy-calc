@@ -9,7 +9,9 @@ window.CATALOG = {
       "wavelength_nm": 405,
       "power_mW": 4.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps405/qtn004380-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS450",
@@ -17,7 +19,9 @@ window.CATALOG = {
       "wavelength_nm": 450,
       "power_mW": 4.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps450/qtn005690-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS520",
@@ -25,7 +29,9 @@ window.CATALOG = {
       "wavelength_nm": 520,
       "power_mW": 4.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps520/qtn005693-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS532",
@@ -33,7 +39,9 @@ window.CATALOG = {
       "wavelength_nm": 532,
       "power_mW": 4.5,
       "linewidth_nm": 0.3,
-      "kind": "DPSS"
+      "kind": "DPSS",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps532/22442-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS532-C2",
@@ -41,7 +49,9 @@ window.CATALOG = {
       "wavelength_nm": 532,
       "power_mW": 0.9,
       "linewidth_nm": 0.3,
-      "kind": "DPSS"
+      "kind": "DPSS",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps532-c2/qtn004783-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS635R",
@@ -49,7 +59,9 @@ window.CATALOG = {
       "wavelength_nm": 635,
       "power_mW": 1.2,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps635r/qtn010326-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS635",
@@ -57,7 +69,9 @@ window.CATALOG = {
       "wavelength_nm": 635,
       "power_mW": 4.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps635/qtn010759-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS650F",
@@ -65,7 +79,9 @@ window.CATALOG = {
       "wavelength_nm": 650,
       "power_mW": 4.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps650f/qtn005696-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS670F",
@@ -73,7 +89,9 @@ window.CATALOG = {
       "wavelength_nm": 670,
       "power_mW": 4.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps670f/qtn005697-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS780S",
@@ -83,7 +101,9 @@ window.CATALOG = {
       "wavelength_max_nm": 795,
       "power_mW": 2.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps780s/qtn005698-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS850",
@@ -91,7 +111,9 @@ window.CATALOG = {
       "wavelength_nm": 850,
       "power_mW": 3.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps850/qtn005703-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS980",
@@ -99,7 +121,9 @@ window.CATALOG = {
       "wavelength_nm": 980,
       "power_mW": 4.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps980/qtn005705-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "CPS980S",
@@ -109,7 +133,9 @@ window.CATALOG = {
       "wavelength_max_nm": 990,
       "power_mW": 4.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/c/cp/cps/cps980s/qtn005706-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HNLS008L",
@@ -117,7 +143,9 @@ window.CATALOG = {
       "wavelength_nm": 632.8,
       "power_mW": 0.8,
       "linewidth_nm": 0.002,
-      "kind": "гелий-неон, не ниже 0.8 мВт"
+      "kind": "гелий-неон, не ниже 0.8 мВт",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hn/hnl/hnls008l/22152-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HNL020LB",
@@ -125,7 +153,9 @@ window.CATALOG = {
       "wavelength_nm": 632.8,
       "power_mW": 2.0,
       "linewidth_nm": 0.002,
-      "kind": "гелий-неон, не ниже 2 мВт"
+      "kind": "гелий-неон, не ниже 2 мВт",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hn/hnl/hnl020lb/doc-104375.pdf",
+      "datasheet_kind": "руководство"
     },
     {
       "id": "HNL050LB",
@@ -133,7 +163,9 @@ window.CATALOG = {
       "wavelength_nm": 632.8,
       "power_mW": 5.0,
       "linewidth_nm": 0.002,
-      "kind": "гелий-неон, не ниже 5 мВт"
+      "kind": "гелий-неон, не ниже 5 мВт",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hn/hnl/hnl020lb/doc-104375.pdf",
+      "datasheet_kind": "руководство"
     },
     {
       "id": "L405P20",
@@ -141,7 +173,9 @@ window.CATALOG = {
       "wavelength_nm": 405,
       "power_mW": 20,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l4/l40/l405p20/qtn009848-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L450G2",
@@ -149,7 +183,9 @@ window.CATALOG = {
       "wavelength_nm": 450,
       "power_mW": 100,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод, не ниже 100 мВт"
+      "kind": "лазерный диод, не ниже 100 мВт",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l4/l45/l450g2/qtn055368-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L473P100",
@@ -157,7 +193,9 @@ window.CATALOG = {
       "wavelength_nm": 473,
       "power_mW": 100,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l4/l47/l473p100/qtn017277-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L488P60",
@@ -165,7 +203,9 @@ window.CATALOG = {
       "wavelength_nm": 488,
       "power_mW": 60,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l4/l48/l488p60/qtn008440-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L505P30",
@@ -173,7 +213,9 @@ window.CATALOG = {
       "wavelength_nm": 505,
       "power_mW": 30,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l5/l50/l505p30/doc-102837.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L515A1",
@@ -181,7 +223,9 @@ window.CATALOG = {
       "wavelength_nm": 515,
       "power_mW": 10,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l5/l51/l515a1/qtn035674-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L520P50",
@@ -189,7 +233,9 @@ window.CATALOG = {
       "wavelength_nm": 520,
       "power_mW": 50,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l5/l52/l520p50/qtn010002-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L635P5",
@@ -197,7 +243,9 @@ window.CATALOG = {
       "wavelength_nm": 635,
       "power_mW": 5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l635p5/qtn007849-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6320G",
@@ -205,7 +253,9 @@ window.CATALOG = {
       "wavelength_nm": 635,
       "power_mW": 10,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://www.ushio.co.jp/jp/products/product_file/file/UIE_DS_HL6320G.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6322G",
@@ -213,7 +263,9 @@ window.CATALOG = {
       "wavelength_nm": 635,
       "power_mW": 15,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6322g/ttn091201-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL63163DG",
@@ -221,7 +273,9 @@ window.CATALOG = {
       "wavelength_nm": 633,
       "power_mW": 100,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl63163dg/qtn007269-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L638P040",
@@ -229,7 +283,9 @@ window.CATALOG = {
       "wavelength_nm": 638,
       "power_mW": 40,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l638p040/21205-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L650P007",
@@ -237,7 +293,9 @@ window.CATALOG = {
       "wavelength_nm": 650,
       "power_mW": 7,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l65/l650p007/21024-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L658P040",
@@ -245,7 +303,9 @@ window.CATALOG = {
       "wavelength_nm": 658,
       "power_mW": 40,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l65/l658p040/21158-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L780P010",
@@ -253,7 +313,9 @@ window.CATALOG = {
       "wavelength_nm": 780,
       "power_mW": 10,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l7/l78/l780p010/11908-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L850P010",
@@ -261,7 +323,9 @@ window.CATALOG = {
       "wavelength_nm": 850,
       "power_mW": 10,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l850p010/11910-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L850P030",
@@ -269,7 +333,9 @@ window.CATALOG = {
       "wavelength_nm": 850,
       "power_mW": 30,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l850p030/11914-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L980P010",
@@ -277,7 +343,9 @@ window.CATALOG = {
       "wavelength_nm": 980,
       "power_mW": 10,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l9/l98/l980p010/11916-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L980P030",
@@ -285,7 +353,9 @@ window.CATALOG = {
       "wavelength_nm": 980,
       "power_mW": 30,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l9/l98/l980p030/11917-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L375P70MLD",
@@ -293,7 +363,9 @@ window.CATALOG = {
       "wavelength_nm": 375.0,
       "power_mW": 70.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l3/l37/l375p70mld/qtn009283-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L404P400M",
@@ -301,7 +373,9 @@ window.CATALOG = {
       "wavelength_nm": 404.0,
       "power_mW": 400.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l4/l40/l404p400m/qtn007982-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "DL5146-101S",
@@ -309,7 +383,9 @@ window.CATALOG = {
       "wavelength_nm": 405.0,
       "power_mW": 40.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/d/dl/dl5/dl5146-101s/22085-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L405A1",
@@ -317,7 +393,9 @@ window.CATALOG = {
       "wavelength_nm": 405.0,
       "power_mW": 175.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод, мощность не ниже паспорта"
+      "kind": "лазерный диод, мощность не ниже паспорта",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l4/l40/l405a1/qtn055346-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L405G1",
@@ -325,7 +403,9 @@ window.CATALOG = {
       "wavelength_nm": 405.0,
       "power_mW": 1000.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l4/l40/l405g1/qtn020666-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L450G3",
@@ -333,7 +413,9 @@ window.CATALOG = {
       "wavelength_nm": 450.0,
       "power_mW": 100.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод, мощность не ниже паспорта"
+      "kind": "лазерный диод, мощность не ниже паспорта",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l4/l45/l450g3/qtn055369-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L450P1600MM",
@@ -341,7 +423,9 @@ window.CATALOG = {
       "wavelength_nm": 450.0,
       "power_mW": 1600.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l4/l45/l450p1600mm/qtn010215-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L514A2",
@@ -349,7 +433,9 @@ window.CATALOG = {
       "wavelength_nm": 514.0,
       "power_mW": 45.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод, мощность не ниже паспорта"
+      "kind": "лазерный диод, мощность не ниже паспорта",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l5/l51/l514a2/doc-102943.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L520A1",
@@ -357,7 +443,9 @@ window.CATALOG = {
       "wavelength_nm": 520.0,
       "power_mW": 30.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод, мощность не ниже паспорта"
+      "kind": "лазерный диод, мощность не ниже паспорта",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l5/l52/l520a1/qtn055434-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "PL520",
@@ -365,7 +453,9 @@ window.CATALOG = {
       "wavelength_nm": 520.0,
       "power_mW": 50.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/p/pl/pl5/pl520/qtn007187-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L520A2",
@@ -373,7 +463,9 @@ window.CATALOG = {
       "wavelength_nm": 520.0,
       "power_mW": 110.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод, мощность не ниже паспорта"
+      "kind": "лазерный диод, мощность не ниже паспорта",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l5/l52/l520a2/qtn055435-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L528A1",
@@ -381,7 +473,9 @@ window.CATALOG = {
       "wavelength_nm": 528.0,
       "power_mW": 70.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод, мощность не ниже паспорта"
+      "kind": "лазерный диод, мощность не ниже паспорта",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l5/l52/l528a1/doc-104973.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "DJ532-10",
@@ -389,7 +483,9 @@ window.CATALOG = {
       "wavelength_nm": 532.0,
       "power_mW": 10.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/d/dj/dj5/dj532-10/22440-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "DJ532-40",
@@ -397,7 +493,9 @@ window.CATALOG = {
       "wavelength_nm": 532.0,
       "power_mW": 40.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/d/dj/dj5/dj532-40/22441-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6312G",
@@ -405,7 +503,9 @@ window.CATALOG = {
       "wavelength_nm": 635.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6312g/ttn028805-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L637P5",
@@ -413,7 +513,9 @@ window.CATALOG = {
       "wavelength_nm": 637.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l637p5/qtn007847-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL63142DG",
@@ -421,7 +523,9 @@ window.CATALOG = {
       "wavelength_nm": 637.0,
       "power_mW": 100.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl63142dg/qtn007267-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL63133DG",
@@ -429,7 +533,9 @@ window.CATALOG = {
       "wavelength_nm": 637.0,
       "power_mW": 170.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl63133dg/21755-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6388MG",
@@ -437,7 +543,9 @@ window.CATALOG = {
       "wavelength_nm": 637.0,
       "power_mW": 250.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6388mg/21338-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L637G1",
@@ -445,7 +553,9 @@ window.CATALOG = {
       "wavelength_nm": 637.0,
       "power_mW": 1200.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l637g1/qtn037441-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L638P150",
@@ -453,7 +563,9 @@ window.CATALOG = {
       "wavelength_nm": 638.0,
       "power_mW": 150.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l638p150/qtn016065-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L638P200",
@@ -461,7 +573,9 @@ window.CATALOG = {
       "wavelength_nm": 638.0,
       "power_mW": 200.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l638p200/qtn017281-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L638P700M",
@@ -469,7 +583,9 @@ window.CATALOG = {
       "wavelength_nm": 638.0,
       "power_mW": 700.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l63/l638p700m/qtn007880-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6358MG",
@@ -477,7 +593,9 @@ window.CATALOG = {
       "wavelength_nm": 639.0,
       "power_mW": 10.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6358mg/ttn006172-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6323MG",
@@ -485,7 +603,9 @@ window.CATALOG = {
       "wavelength_nm": 639.0,
       "power_mW": 30.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6323mg/ttn006174-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6362MG",
@@ -493,7 +613,9 @@ window.CATALOG = {
       "wavelength_nm": 640.0,
       "power_mW": 40.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6362mg/ttn091203-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6364DG",
@@ -501,7 +623,9 @@ window.CATALOG = {
       "wavelength_nm": 642.0,
       "power_mW": 60.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6364dg/ttn006152-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6366DG",
@@ -509,7 +633,9 @@ window.CATALOG = {
       "wavelength_nm": 642.0,
       "power_mW": 80.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6366dg/ttn006153-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6385DG",
@@ -517,7 +643,9 @@ window.CATALOG = {
       "wavelength_nm": 642.0,
       "power_mW": 150.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6385dg/ttn006154-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6501MG",
@@ -525,7 +653,9 @@ window.CATALOG = {
       "wavelength_nm": 658.0,
       "power_mW": 30.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6501mg/ttn006161-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6544FM",
@@ -533,7 +663,9 @@ window.CATALOG = {
       "wavelength_nm": 660.0,
       "power_mW": 50.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6544fm/21761-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6545MG",
@@ -541,7 +673,9 @@ window.CATALOG = {
       "wavelength_nm": 660.0,
       "power_mW": 120.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6545mg/19406-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L660P120",
@@ -549,7 +683,9 @@ window.CATALOG = {
       "wavelength_nm": 660.0,
       "power_mW": 120.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l66/l660p120/qtn007819-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L670VH1",
@@ -557,7 +693,9 @@ window.CATALOG = {
       "wavelength_nm": 670.0,
       "power_mW": 1.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l6/l67/l670vh1/qtn040036-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6748MG",
@@ -565,7 +703,9 @@ window.CATALOG = {
       "wavelength_nm": 670.0,
       "power_mW": 10.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6748mg/qtn007257-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6714G",
@@ -573,7 +713,9 @@ window.CATALOG = {
       "wavelength_nm": 670.0,
       "power_mW": 10.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6714g/8931-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6756MG",
@@ -581,7 +723,9 @@ window.CATALOG = {
       "wavelength_nm": 670.0,
       "power_mW": 15.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6756mg/ttn026313-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6750MG",
@@ -589,7 +733,9 @@ window.CATALOG = {
       "wavelength_nm": 685.0,
       "power_mW": 50.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6750mg/ttn006155-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL6738MG",
@@ -597,7 +743,9 @@ window.CATALOG = {
       "wavelength_nm": 690.0,
       "power_mW": 30.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl6/hl6738mg/ttn091213-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL7001MG",
@@ -605,7 +753,9 @@ window.CATALOG = {
       "wavelength_nm": 705.0,
       "power_mW": 40.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl7/hl7001mg/ttn006156-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL7302MG",
@@ -613,7 +763,9 @@ window.CATALOG = {
       "wavelength_nm": 730.0,
       "power_mW": 40.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl7/hl7302mg/ttn008574-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L760VH1",
@@ -621,7 +773,9 @@ window.CATALOG = {
       "wavelength_nm": 760.0,
       "power_mW": 0.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l7/l76/l760vh1/qtn048237-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L763VH1",
@@ -629,7 +783,9 @@ window.CATALOG = {
       "wavelength_nm": 763.0,
       "power_mW": 0.5,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l7/l76/l763vh1/qtn048238-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L785P5",
@@ -637,7 +793,9 @@ window.CATALOG = {
       "wavelength_nm": 785.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l7/l78/l785p5/qtn007821-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L785P25",
@@ -645,7 +803,9 @@ window.CATALOG = {
       "wavelength_nm": 785.0,
       "power_mW": 25.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l7/l78/l785p25/qtn007824-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L785P090",
@@ -653,7 +813,9 @@ window.CATALOG = {
       "wavelength_nm": 785.0,
       "power_mW": 90.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l7/l78/l785p090/21159-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "LD785-SEV300",
@@ -661,7 +823,9 @@ window.CATALOG = {
       "wavelength_nm": 785.0,
       "power_mW": 300.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/ld/ld7/ld785-sev300/qtn008231-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "LD785-SH300",
@@ -669,7 +833,9 @@ window.CATALOG = {
       "wavelength_nm": 785.0,
       "power_mW": 300.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/ld/ld7/ld785-sh300/qtn004327-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "LD785-SE400",
@@ -677,7 +843,9 @@ window.CATALOG = {
       "wavelength_nm": 785.0,
       "power_mW": 400.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/ld/ld7/ld785-se400/qtn005669-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L795VH1",
@@ -685,7 +853,9 @@ window.CATALOG = {
       "wavelength_nm": 795.0,
       "power_mW": 0.25,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l7/l79/l795vh1/qtn040037-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "M9-808-0150",
@@ -693,7 +863,9 @@ window.CATALOG = {
       "wavelength_nm": 808.0,
       "power_mW": 150.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/m/m9/m9-/m9-808-0150/21530-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L808P200",
@@ -701,7 +873,9 @@ window.CATALOG = {
       "wavelength_nm": 808.0,
       "power_mW": 200.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l80/l808p200/11912-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L808H1",
@@ -709,7 +883,9 @@ window.CATALOG = {
       "wavelength_nm": 808.0,
       "power_mW": 300.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l80/l808h1/qtn044758-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L808P500MM",
@@ -717,7 +893,9 @@ window.CATALOG = {
       "wavelength_nm": 808.0,
       "power_mW": 500.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l80/l808p500mm/doc-105516.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "LD808-SE500",
@@ -725,7 +903,9 @@ window.CATALOG = {
       "wavelength_nm": 808.0,
       "power_mW": 500.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld808-se500/qtn010873-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "LD808-SEV500",
@@ -733,7 +913,9 @@ window.CATALOG = {
       "wavelength_nm": 808.0,
       "power_mW": 500.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld808-sev500/qtn015323-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L808P1000MM",
@@ -741,7 +923,9 @@ window.CATALOG = {
       "wavelength_nm": 808.0,
       "power_mW": 1000.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l80/l808p1000mm/qtn010697-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L820P100",
@@ -749,7 +933,9 @@ window.CATALOG = {
       "wavelength_nm": 820.0,
       "power_mW": 100.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l82/l820p100/qtn016291-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L820P200",
@@ -757,7 +943,9 @@ window.CATALOG = {
       "wavelength_nm": 820.0,
       "power_mW": 200.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l82/l820p200/qtn016290-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "HL8338MG",
@@ -765,7 +953,9 @@ window.CATALOG = {
       "wavelength_nm": 830.0,
       "power_mW": 50.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/h/hl/hl8/hl8338mg/21207-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L830H1",
@@ -773,7 +963,9 @@ window.CATALOG = {
       "wavelength_nm": 830.0,
       "power_mW": 250.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l83/l830h1/qtn042516-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "LD830-SE650",
@@ -781,7 +973,9 @@ window.CATALOG = {
       "wavelength_nm": 830.0,
       "power_mW": 650.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld830-se650/qtn015933-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "LD830-MA1W",
@@ -789,7 +983,9 @@ window.CATALOG = {
       "wavelength_nm": 830.0,
       "power_mW": 1000.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld830-ma1w/qtn004367-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "LD830-ME2W",
@@ -797,7 +993,9 @@ window.CATALOG = {
       "wavelength_nm": 830.0,
       "power_mW": 2000.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld830-me2w/qtn010232-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L840P200",
@@ -805,7 +1003,9 @@ window.CATALOG = {
       "wavelength_nm": 840.0,
       "power_mW": 200.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l84/l840p200/qtn017293-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L850VH1",
@@ -813,7 +1013,9 @@ window.CATALOG = {
       "wavelength_nm": 850.0,
       "power_mW": 1.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l850vh1/qtn042040-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L852P50",
@@ -821,7 +1023,9 @@ window.CATALOG = {
       "wavelength_nm": 852.0,
       "power_mW": 50.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l852p50/qtn007843-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L852P100",
@@ -829,7 +1033,9 @@ window.CATALOG = {
       "wavelength_nm": 852.0,
       "power_mW": 100.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l852p100/qtn007837-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L852P150",
@@ -837,7 +1043,9 @@ window.CATALOG = {
       "wavelength_nm": 852.0,
       "power_mW": 150.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l852p150/qtn007840-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L852SEV1",
@@ -845,7 +1053,9 @@ window.CATALOG = {
       "wavelength_nm": 852.0,
       "power_mW": 270.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l852sev1/qtn053394-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L852H1",
@@ -853,7 +1063,9 @@ window.CATALOG = {
       "wavelength_nm": 852.0,
       "power_mW": 300.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l85/l852h1/qtn042501-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "LD852-SE600",
@@ -861,7 +1073,9 @@ window.CATALOG = {
       "wavelength_nm": 852.0,
       "power_mW": 600.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld852-se600/qtn015677-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "LD852-SEV600",
@@ -869,7 +1083,9 @@ window.CATALOG = {
       "wavelength_nm": 852.0,
       "power_mW": 600.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/ld/ld8/ld852-sev600/qtn015883-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L880P010",
@@ -877,7 +1093,9 @@ window.CATALOG = {
       "wavelength_nm": 880.0,
       "power_mW": 10.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l88/l880p010/qtn007749-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L895VH1",
@@ -885,7 +1103,9 @@ window.CATALOG = {
       "wavelength_nm": 895.0,
       "power_mW": 0.2,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l8/l89/l895vh1/qtn040038-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L904P010",
@@ -893,7 +1113,9 @@ window.CATALOG = {
       "wavelength_nm": 904.0,
       "power_mW": 10.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l9/l90/l904p010/qtn006283-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "M9-940-0200",
@@ -901,7 +1123,9 @@ window.CATALOG = {
       "wavelength_nm": 940.0,
       "power_mW": 200.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/m/m9/m9-/m9-940-0200/21538-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L960H1",
@@ -909,7 +1133,9 @@ window.CATALOG = {
       "wavelength_nm": 960.0,
       "power_mW": 250.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l9/l96/l960h1/qtn042877-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L976SEV1",
@@ -917,7 +1143,9 @@ window.CATALOG = {
       "wavelength_nm": 976.0,
       "power_mW": 270.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l9/l97/l976sev1/qtn052469-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L980P100A",
@@ -925,7 +1153,9 @@ window.CATALOG = {
       "wavelength_nm": 980.0,
       "power_mW": 100.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l9/l98/l980p100a/qtn007961-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L980H1",
@@ -933,7 +1163,9 @@ window.CATALOG = {
       "wavelength_nm": 980.0,
       "power_mW": 200.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l9/l98/l980h1/qtn041784-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L980P200",
@@ -941,7 +1173,9 @@ window.CATALOG = {
       "wavelength_nm": 980.0,
       "power_mW": 200.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l9/l98/l980p200/qtn007936-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "M9-A64-0200",
@@ -949,7 +1183,9 @@ window.CATALOG = {
       "wavelength_nm": 1064.0,
       "power_mW": 200.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/m/m9/m9-/m9-a64-0200/21542-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1064H1",
@@ -957,7 +1193,9 @@ window.CATALOG = {
       "wavelength_nm": 1064.0,
       "power_mW": 300.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l10/l1064h1/qtn043811-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1064H2",
@@ -965,7 +1203,9 @@ window.CATALOG = {
       "wavelength_nm": 1064.0,
       "power_mW": 450.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l10/l1064h2/qtn044886-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1270P5DFB",
@@ -973,7 +1213,9 @@ window.CATALOG = {
       "wavelength_nm": 1270.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l12/l1270p5dfb/qtn052575-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1290P5DFB",
@@ -981,7 +1223,9 @@ window.CATALOG = {
       "wavelength_nm": 1290.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l12/l1290p5dfb/qtn052576-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1310P5DFB",
@@ -989,7 +1233,9 @@ window.CATALOG = {
       "wavelength_nm": 1310.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l13/l1310p5dfb/qtn010039-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "FPL1053T",
@@ -997,7 +1243,9 @@ window.CATALOG = {
       "wavelength_nm": 1310.0,
       "power_mW": 300.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/f/fp/fpl/fpl1053t/19702-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1310G1",
@@ -1005,7 +1253,9 @@ window.CATALOG = {
       "wavelength_nm": 1310.0,
       "power_mW": 2000.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l13/l1310g1/qtn024012-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1330P5DFB",
@@ -1013,7 +1263,9 @@ window.CATALOG = {
       "wavelength_nm": 1330.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l13/l1330p5dfb/qtn052577-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1370G1",
@@ -1021,7 +1273,9 @@ window.CATALOG = {
       "wavelength_nm": 1370.0,
       "power_mW": 2000.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l13/l1370g1/qtn025270-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1450G1",
@@ -1029,7 +1283,9 @@ window.CATALOG = {
       "wavelength_nm": 1450.0,
       "power_mW": 2000.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l14/l1450g1/qtn025271-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1470P5DFB",
@@ -1037,7 +1293,9 @@ window.CATALOG = {
       "wavelength_nm": 1470.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l14/l1470p5dfb/qtn053260-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1480G1",
@@ -1045,7 +1303,9 @@ window.CATALOG = {
       "wavelength_nm": 1480.0,
       "power_mW": 2000.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l14/l1480g1/qtn025272-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1490P5DFB",
@@ -1053,7 +1313,9 @@ window.CATALOG = {
       "wavelength_nm": 1490.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l14/l1490p5dfb/qtn053261-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1510P5DFB",
@@ -1061,7 +1323,9 @@ window.CATALOG = {
       "wavelength_nm": 1510.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1510p5dfb/qtn053262-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1530P5DFB",
@@ -1069,7 +1333,9 @@ window.CATALOG = {
       "wavelength_nm": 1530.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1530p5dfb/qtn053264-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1550P5DFB",
@@ -1077,7 +1343,9 @@ window.CATALOG = {
       "wavelength_nm": 1550.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1550p5dfb/qtn010037-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "ML925B45F",
@@ -1085,7 +1353,9 @@ window.CATALOG = {
       "wavelength_nm": 1550.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/m/ml/ml9/ml925b45f/15839-m01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "FPL1055T",
@@ -1093,7 +1363,9 @@ window.CATALOG = {
       "wavelength_nm": 1550.0,
       "power_mW": 300.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/f/fp/fpl/fpl1055t/19704-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1550G1",
@@ -1101,7 +1373,9 @@ window.CATALOG = {
       "wavelength_nm": 1550.0,
       "power_mW": 1700.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1550g1/qtn025273-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "DFB1550T",
@@ -1109,7 +1383,9 @@ window.CATALOG = {
       "wavelength_nm": 1555.0,
       "power_mW": 130.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/d/df/dfb/dfb1550t/doc-101787.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1570P5DFB",
@@ -1117,7 +1393,9 @@ window.CATALOG = {
       "wavelength_nm": 1570.0,
       "power_mW": 5.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1570p5dfb/qtn053265-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "L1575G1",
@@ -1125,7 +1403,9 @@ window.CATALOG = {
       "wavelength_nm": 1575.0,
       "power_mW": 1700.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/l/l1/l15/l1575g1/qtn025274-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "FPL1054T",
@@ -1133,7 +1413,9 @@ window.CATALOG = {
       "wavelength_nm": 1625.0,
       "power_mW": 200.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/f/fp/fpl/fpl1054t/19703-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "DFB1642T",
@@ -1141,7 +1423,9 @@ window.CATALOG = {
       "wavelength_nm": 1642.0,
       "power_mW": 80.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/d/df/dfb/dfb1642t/doc-101788.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "DFB1650T",
@@ -1149,7 +1433,9 @@ window.CATALOG = {
       "wavelength_nm": 1649.0,
       "power_mW": 80.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/d/df/dfb/dfb1650t/doc-101789.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "FPL1059T",
@@ -1157,7 +1443,9 @@ window.CATALOG = {
       "wavelength_nm": 1650.0,
       "power_mW": 225.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/f/fp/fpl/fpl1059t/19705-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "DFB1654T",
@@ -1165,7 +1453,9 @@ window.CATALOG = {
       "wavelength_nm": 1653.0,
       "power_mW": 80.0,
       "linewidth_nm": 1.0,
-      "kind": "лазерный диод"
+      "kind": "лазерный диод",
+      "datasheet": "https://media.thorlabs.com/globalassets/items/d/df/dfb/dfb1654t/doc-101790.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "OBIS-375LX-16",
@@ -1173,7 +1463,9 @@ window.CATALOG = {
       "wavelength_nm": 375,
       "power_mW": 16,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-375LX-50",
@@ -1181,7 +1473,9 @@ window.CATALOG = {
       "wavelength_nm": 375,
       "power_mW": 50,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-405LX-50",
@@ -1189,7 +1483,9 @@ window.CATALOG = {
       "wavelength_nm": 405,
       "power_mW": 50,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-405LX-100",
@@ -1197,7 +1493,9 @@ window.CATALOG = {
       "wavelength_nm": 405,
       "power_mW": 100,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-413LX-140",
@@ -1205,7 +1503,9 @@ window.CATALOG = {
       "wavelength_nm": 413,
       "power_mW": 140,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-413LX-200",
@@ -1213,7 +1513,9 @@ window.CATALOG = {
       "wavelength_nm": 413,
       "power_mW": 200,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-413LX-250",
@@ -1221,7 +1523,9 @@ window.CATALOG = {
       "wavelength_nm": 413,
       "power_mW": 250,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-413LX-365",
@@ -1229,7 +1533,9 @@ window.CATALOG = {
       "wavelength_nm": 413,
       "power_mW": 365,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-422LX-100",
@@ -1237,7 +1543,9 @@ window.CATALOG = {
       "wavelength_nm": 422,
       "power_mW": 100,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-445LX-75",
@@ -1245,7 +1553,9 @@ window.CATALOG = {
       "wavelength_nm": 445,
       "power_mW": 75,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-445LX-365",
@@ -1253,7 +1563,9 @@ window.CATALOG = {
       "wavelength_nm": 445,
       "power_mW": 365,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-458LX-75",
@@ -1261,7 +1573,9 @@ window.CATALOG = {
       "wavelength_nm": 458,
       "power_mW": 75,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-458LX-365",
@@ -1269,7 +1583,9 @@ window.CATALOG = {
       "wavelength_nm": 458,
       "power_mW": 365,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-473LX-75",
@@ -1277,7 +1593,9 @@ window.CATALOG = {
       "wavelength_nm": 473,
       "power_mW": 75,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-473LX-200",
@@ -1285,7 +1603,9 @@ window.CATALOG = {
       "wavelength_nm": 473,
       "power_mW": 200,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-488LX-50",
@@ -1293,7 +1613,9 @@ window.CATALOG = {
       "wavelength_nm": 488,
       "power_mW": 50,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-488LX-100",
@@ -1301,7 +1623,9 @@ window.CATALOG = {
       "wavelength_nm": 488,
       "power_mW": 100,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-488LX-150",
@@ -1309,7 +1633,9 @@ window.CATALOG = {
       "wavelength_nm": 488,
       "power_mW": 150,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-488LS-20",
@@ -1317,7 +1643,9 @@ window.CATALOG = {
       "wavelength_nm": 488,
       "power_mW": 20,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-488LS-60",
@@ -1325,7 +1653,9 @@ window.CATALOG = {
       "wavelength_nm": 488,
       "power_mW": 60,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-488LS-80",
@@ -1333,7 +1663,9 @@ window.CATALOG = {
       "wavelength_nm": 488,
       "power_mW": 80,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-488LS-100",
@@ -1341,7 +1673,9 @@ window.CATALOG = {
       "wavelength_nm": 488,
       "power_mW": 100,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-488LS-150",
@@ -1349,7 +1683,9 @@ window.CATALOG = {
       "wavelength_nm": 488,
       "power_mW": 150,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-488LS-200",
@@ -1357,7 +1693,9 @@ window.CATALOG = {
       "wavelength_nm": 488,
       "power_mW": 200,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-505LX-50",
@@ -1365,7 +1703,9 @@ window.CATALOG = {
       "wavelength_nm": 505,
       "power_mW": 50,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-505LS-30",
@@ -1373,7 +1713,9 @@ window.CATALOG = {
       "wavelength_nm": 505,
       "power_mW": 30,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-505LS-100",
@@ -1381,7 +1723,9 @@ window.CATALOG = {
       "wavelength_nm": 505,
       "power_mW": 100,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-505LS-150",
@@ -1389,7 +1733,9 @@ window.CATALOG = {
       "wavelength_nm": 505,
       "power_mW": 150,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-514LX-40",
@@ -1397,7 +1743,9 @@ window.CATALOG = {
       "wavelength_nm": 514,
       "power_mW": 40,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-514LS-20",
@@ -1405,7 +1753,9 @@ window.CATALOG = {
       "wavelength_nm": 514,
       "power_mW": 20,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-514LS-100",
@@ -1413,7 +1763,9 @@ window.CATALOG = {
       "wavelength_nm": 514,
       "power_mW": 100,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-514LS-150",
@@ -1421,7 +1773,9 @@ window.CATALOG = {
       "wavelength_nm": 514,
       "power_mW": 150,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-522LX-40",
@@ -1429,7 +1783,9 @@ window.CATALOG = {
       "wavelength_nm": 522,
       "power_mW": 40,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-532LS-20",
@@ -1437,7 +1793,9 @@ window.CATALOG = {
       "wavelength_nm": 532,
       "power_mW": 20,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-532LS-50",
@@ -1445,7 +1803,9 @@ window.CATALOG = {
       "wavelength_nm": 532,
       "power_mW": 50,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-532LS-80",
@@ -1453,7 +1813,9 @@ window.CATALOG = {
       "wavelength_nm": 532,
       "power_mW": 80,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-532LS-100",
@@ -1461,7 +1823,9 @@ window.CATALOG = {
       "wavelength_nm": 532,
       "power_mW": 100,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-532LS-150",
@@ -1469,7 +1833,9 @@ window.CATALOG = {
       "wavelength_nm": 532,
       "power_mW": 150,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-532LS-200",
@@ -1477,7 +1843,9 @@ window.CATALOG = {
       "wavelength_nm": 532,
       "power_mW": 200,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-552LS-20",
@@ -1485,7 +1853,9 @@ window.CATALOG = {
       "wavelength_nm": 552,
       "power_mW": 20,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-552LS-60",
@@ -1493,7 +1863,9 @@ window.CATALOG = {
       "wavelength_nm": 552,
       "power_mW": 60,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-552LS-80",
@@ -1501,7 +1873,9 @@ window.CATALOG = {
       "wavelength_nm": 552,
       "power_mW": 80,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-552LS-100",
@@ -1509,7 +1883,9 @@ window.CATALOG = {
       "wavelength_nm": 552,
       "power_mW": 100,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-552LS-150",
@@ -1517,7 +1893,9 @@ window.CATALOG = {
       "wavelength_nm": 552,
       "power_mW": 150,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-561LS-20",
@@ -1525,7 +1903,9 @@ window.CATALOG = {
       "wavelength_nm": 561,
       "power_mW": 20,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-561LS-50",
@@ -1533,7 +1913,9 @@ window.CATALOG = {
       "wavelength_nm": 561,
       "power_mW": 50,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-561LS-80",
@@ -1541,7 +1923,9 @@ window.CATALOG = {
       "wavelength_nm": 561,
       "power_mW": 80,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-561LS-100",
@@ -1549,7 +1933,9 @@ window.CATALOG = {
       "wavelength_nm": 561,
       "power_mW": 100,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-561LS-150",
@@ -1557,7 +1943,9 @@ window.CATALOG = {
       "wavelength_nm": 561,
       "power_mW": 150,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-561LS-200",
@@ -1565,7 +1953,9 @@ window.CATALOG = {
       "wavelength_nm": 561,
       "power_mW": 200,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-594LS-20",
@@ -1573,7 +1963,9 @@ window.CATALOG = {
       "wavelength_nm": 594,
       "power_mW": 20,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-594LS-60",
@@ -1581,7 +1973,9 @@ window.CATALOG = {
       "wavelength_nm": 594,
       "power_mW": 60,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-594LS-100",
@@ -1589,7 +1983,9 @@ window.CATALOG = {
       "wavelength_nm": 594,
       "power_mW": 100,
       "linewidth_nm": 0.2,
-      "kind": "Coherent OBIS, твердотельный"
+      "kind": "Coherent OBIS, твердотельный",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-633LX-70",
@@ -1597,7 +1993,9 @@ window.CATALOG = {
       "wavelength_nm": 633,
       "power_mW": 70,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-637LX-140",
@@ -1605,7 +2003,9 @@ window.CATALOG = {
       "wavelength_nm": 637,
       "power_mW": 140,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-637LX-160",
@@ -1613,7 +2013,9 @@ window.CATALOG = {
       "wavelength_nm": 637,
       "power_mW": 160,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-640LX-40",
@@ -1621,7 +2023,9 @@ window.CATALOG = {
       "wavelength_nm": 640,
       "power_mW": 40,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-640LX-100",
@@ -1629,7 +2033,9 @@ window.CATALOG = {
       "wavelength_nm": 640,
       "power_mW": 100,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-647LX-120",
@@ -1637,7 +2043,9 @@ window.CATALOG = {
       "wavelength_nm": 647,
       "power_mW": 120,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-660LX-100",
@@ -1645,7 +2053,9 @@ window.CATALOG = {
       "wavelength_nm": 660,
       "power_mW": 100,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-685LX-40",
@@ -1653,7 +2063,9 @@ window.CATALOG = {
       "wavelength_nm": 685,
       "power_mW": 40,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-690LX-160",
@@ -1661,7 +2073,9 @@ window.CATALOG = {
       "wavelength_nm": 690,
       "power_mW": 160,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-730LX-30",
@@ -1669,7 +2083,9 @@ window.CATALOG = {
       "wavelength_nm": 730,
       "power_mW": 30,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-750LX-20",
@@ -1677,7 +2093,9 @@ window.CATALOG = {
       "wavelength_nm": 750,
       "power_mW": 20,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-785LX-100",
@@ -1685,7 +2103,9 @@ window.CATALOG = {
       "wavelength_nm": 785,
       "power_mW": 100,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-808LX-150",
@@ -1693,7 +2113,9 @@ window.CATALOG = {
       "wavelength_nm": 808,
       "power_mW": 150,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-980LX-100",
@@ -1701,7 +2123,9 @@ window.CATALOG = {
       "wavelength_nm": 980,
       "power_mW": 100,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "OBIS-980LX-150",
@@ -1709,7 +2133,9 @@ window.CATALOG = {
       "wavelength_nm": 980,
       "power_mW": 150,
       "linewidth_nm": 1.0,
-      "kind": "Coherent OBIS, диодный модуль"
+      "kind": "Coherent OBIS, диодный модуль",
+      "datasheet": "https://www.coherent.com/content/dam/coherent/site/en/resources/datasheet/lasers/obis-family-ds.pdf",
+      "datasheet_kind": "паспорт семейства"
     },
     {
       "id": "R-30972",
@@ -1717,7 +2143,9 @@ window.CATALOG = {
       "wavelength_nm": 543,
       "power_mW": 2.0,
       "linewidth_nm": 0.002,
-      "kind": "гелий-неон, зелёный, не ниже 2 мВт"
+      "kind": "гелий-неон, зелёный, не ниже 2 мВт",
+      "datasheet": "https://api.p1.mks.com/medias/sys_master/images/images/h58/hf1/9213571760158/DS-10920-HeNe-Laser.pdf",
+      "datasheet_kind": "паспорт"
     }
   ],
   "detectors": [
@@ -1790,7 +2218,9 @@ window.CATALOG = {
           1100,
           0.05
         ]
-      ]
+      ],
+      "datasheet": "https://media.thorlabs.com/globalassets/items/d/de/det/det36a2/ttn134189-d02.pdf",
+      "datasheet_kind": "руководство"
     },
     {
       "id": "DET10A2",
@@ -1849,7 +2279,9 @@ window.CATALOG = {
           1100,
           0.04
         ]
-      ]
+      ],
+      "datasheet": "https://media.thorlabs.com/globalassets/items/d/de/det/det10a2/ttn133878-d02.pdf",
+      "datasheet_kind": "руководство"
     },
     {
       "id": "DET10N2",
@@ -1908,7 +2340,9 @@ window.CATALOG = {
           1700,
           0.25
         ]
-      ]
+      ],
+      "datasheet": "https://media.thorlabs.com/globalassets/items/d/de/det/det10n2/ttn134071-d02.pdf",
+      "datasheet_kind": "руководство"
     },
     {
       "id": "FDS100",
@@ -1963,7 +2397,9 @@ window.CATALOG = {
           1100,
           0.05
         ]
-      ]
+      ],
+      "datasheet": "https://media.thorlabs.com/globalassets/items/f/fd/fds/fds100/0637-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "SM05PD1A",
@@ -2018,7 +2454,9 @@ window.CATALOG = {
           1100,
           0.05
         ]
-      ]
+      ],
+      "datasheet": "https://media.thorlabs.com/globalassets/items/s/sm/sm0/sm05pd1a/8770-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "FDS010",
@@ -2077,7 +2515,9 @@ window.CATALOG = {
           1100,
           0.04
         ]
-      ]
+      ],
+      "datasheet": "https://media.thorlabs.com/globalassets/items/f/fd/fds/fds010/0636-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "FGA21",
@@ -2128,7 +2568,9 @@ window.CATALOG = {
           1700,
           0.35
         ]
-      ]
+      ],
+      "datasheet": "https://media.thorlabs.com/globalassets/items/f/fg/fga/fga21-cal/13847-s01.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "S1337-1010BQ",
@@ -2163,7 +2605,9 @@ window.CATALOG = {
           1100,
           0.05
         ]
-      ]
+      ],
+      "datasheet": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s1337_series_kspd1032e.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "S1337-1010BR",
@@ -2198,7 +2642,9 @@ window.CATALOG = {
           1100,
           0.05
         ]
-      ]
+      ],
+      "datasheet": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s1337_series_kspd1032e.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "S1223",
@@ -2237,7 +2683,9 @@ window.CATALOG = {
           1100,
           0.05
         ]
-      ]
+      ],
+      "datasheet": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s1223_series_kpin1050e.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "S2281",
@@ -2268,7 +2716,9 @@ window.CATALOG = {
           1100,
           0.05
         ]
-      ]
+      ],
+      "datasheet": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s2281_series_kspd1044e.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "G12180-010A",
@@ -2299,7 +2749,9 @@ window.CATALOG = {
           1700,
           0.25
         ]
-      ]
+      ],
+      "datasheet": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/g12180_series_kird1121e.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "G12180-020A",
@@ -2330,7 +2782,9 @@ window.CATALOG = {
           1700,
           0.25
         ]
-      ]
+      ],
+      "datasheet": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/g12180_series_kird1121e.pdf",
+      "datasheet_kind": "паспорт"
     },
     {
       "id": "G12180-050A",
@@ -2361,7 +2815,9 @@ window.CATALOG = {
           1700,
           0.25
         ]
-      ]
+      ],
+      "datasheet": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/g12180_series_kird1121e.pdf",
+      "datasheet_kind": "паспорт"
     }
   ],
   "pairs": [

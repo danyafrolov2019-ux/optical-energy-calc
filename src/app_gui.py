@@ -8,6 +8,7 @@ import json
 import math
 import sys
 import tkinter as tk
+import webbrowser
 from pathlib import Path
 from tkinter import ttk
 
@@ -302,6 +303,18 @@ class EnergyApp(tk.Tk):
 
         self.lbl_pair_info = tk.Label(pad, text="", bg=CARD, fg=MUTED, font=("Segoe UI", 9), justify="left", wraplength=350)
         self.lbl_pair_info.pack(anchor="w", pady=(8, 4))
+        docs = tk.Frame(pad, bg=CARD)
+        docs.pack(fill="x", pady=(0, 4))
+        self.btn_laser_pdf = tk.Button(
+            docs, text="PDF лазера", command=lambda: self._open_datasheet("laser"),
+            bg=BLUE_SOFT, fg=BLUE, relief="flat", font=("Segoe UI", 9), padx=8, pady=4, cursor="hand2",
+        )
+        self.btn_det_pdf = tk.Button(
+            docs, text="PDF приёмника", command=lambda: self._open_datasheet("det"),
+            bg=BLUE_SOFT, fg=BLUE, relief="flat", font=("Segoe UI", 9), padx=8, pady=4, cursor="hand2",
+        )
+        self.btn_laser_pdf.pack(side="left")
+        self.btn_det_pdf.pack(side="left", padx=(8, 0))
 
         tk.Frame(pad, bg=LINE, height=1).pack(fill="x", pady=10)
 
@@ -520,6 +533,12 @@ class EnergyApp(tk.Tk):
             return float(var.get())
         except (tk.TclError, ValueError):
             return default
+
+    def _open_datasheet(self, which: str) -> None:
+        item = self._current_laser() if which == "laser" else self._current_det()
+        url = item.get("datasheet")
+        if url:
+            webbrowser.open(url)
 
     def _current_laser(self) -> dict:
         return self.lasers.get(self.laser_id.get(self.var_laser.get(), ""), self.lasers["CPS635R"])
