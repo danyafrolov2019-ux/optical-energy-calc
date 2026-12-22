@@ -193,12 +193,12 @@
     td:nth-child(n+2), th:nth-child(n+2) { text-align: right; white-space: nowrap; }
     td:first-child { overflow-wrap: anywhere; }
     .pair-list { max-height: 280px; overflow: auto; border: 1px solid var(--line); border-radius: 12px; margin-top: 6px; }
-    .pair-row-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+    .pair-row-item { display: flex; flex-direction: column; align-items: stretch; gap: 4px; padding: 10px 12px; border-bottom: 1px solid var(--line); }
     .pair-row-item:last-child { border-bottom: 0; }
     .pair-row-item.on { background: #e8f2fc; }
-    .pair-pick { appearance: none; border: 0; background: transparent; text-align: left; font: inherit; font-size: 14px; color: var(--text); cursor: pointer; padding: 4px 0; min-width: 0; overflow-wrap: anywhere; }
-    .pdfs { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
-    .pdfs a { color: var(--blue); font-size: 13px; text-decoration: none; white-space: nowrap; }
+    .pair-pick { appearance: none; border: 0; background: transparent; text-align: left; font: inherit; font-size: 15px; line-height: 1.35; color: var(--text); cursor: pointer; padding: 0; width: 100%; white-space: normal; overflow-wrap: break-word; }
+    .pdfs { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+    .pdfs a { color: var(--blue); font-size: 14px; text-decoration: none; }
     .lib { display: flex; flex-direction: column; gap: 6px; }
     .lib a { color: var(--blue); text-decoration: none; overflow-wrap: anywhere; }
     .formula { margin: 0; color: var(--text); font-size: 0.92rem; }
@@ -217,7 +217,7 @@
       <label class="field" for="find">Поиск по названию, длине волны или фирме</label>
       <input id="find" type="search" enterkeyhint="search" autocomplete="off" />
       <p class="counts" id="counts"></p>
-      <p class="field">Готовая пара. Справа PDF паспорта лазера и приёмника</p>
+      <p class="field">Готовая пара. Под названием — PDF паспорта лазера и приёмника</p>
       <div class="pair-list" id="pair-list"></div>
       <p class="hint" id="pair-now"></p>
       <div class="pair-row">
